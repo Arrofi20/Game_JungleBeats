@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: d852f4f4d3e44c742b6b36ba6e45a88b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8963656211078605894
+    second: logo_jungle_beats_0
+  - first:
+      213: -8905947623452567536
+    second: logo_jungle_beats_1
+  - first:
+      213: 8667132241817860288
+    second: logo_jungle_beats_2
+  - first:
+      213: 8921254595214028087
+    second: logo_jungle_beats_3
+  - first:
+      213: 8491941672880417241
+    second: logo_jungle_beats_4
+  - first:
+      213: -2218957910961438080
+    second: logo_jungle_beats_5
+  - first:
+      213: -177975375952656379
+    second: logo_jungle_beats_6
+  - first:
+      213: 6975790576101079601
+    second: logo_jungle_beats_7
+  - first:
+      213: 189881424924715805
+    second: logo_jungle_beats_8
+  - first:
+      213: 5341664329310867584
+    second: logo_jungle_beats_9
+  - first:
+      213: 3563670968072642995
+    second: logo_jungle_beats_10
+  - first:
+      213: 2309706816543677661
+    second: logo_jungle_beats_11
+  - first:
+      213: 6150642422419784671
+    second: logo_jungle_beats_12
+  - first:
+      213: -9118540126455937698
+    second: logo_jungle_beats_13
+  - first:
+      213: -7441007477510363681
+    second: logo_jungle_beats_14
+  - first:
+      213: -3631782494933908458
+    second: logo_jungle_beats_15
+  - first:
+      213: -2950965028488656407
+    second: logo_jungle_beats_16
+  - first:
+      213: -9125769162072117132
+    second: logo_jungle_beats_17
+  - first:
+      213: 7501542278714968927
+    second: logo_jungle_beats_18
+  - first:
+      213: -597555321867346228
+    second: logo_jungle_beats_19
+  - first:
+      213: 7128737277423269623
+    second: logo_jungle_beats_20
+  - first:
+      213: 7710627267056571521
+    second: logo_jungle_beats_21
+  - first:
+      213: -3612550411856035815
+    second: logo_jungle_beats_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: logo_jungle_beats_0
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 128
+        width: 839
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c601e15dd456c70800000000000000
+      internalID: 8963656211078605894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_1
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 174
+        width: 730
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01810eb72d7b76480800000000000000
+      internalID: -8905947623452567536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 71
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c873ee7ad6d74870800000000000000
+      internalID: 8667132241817860288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_3
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dad8a99c9aecb70800000000000000
+      internalID: 8921254595214028087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_4
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 71
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9af5195ff69d570800000000000000
+      internalID: 8491941672880417241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_5
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082c999598da431e0800000000000000
+      internalID: -2218957910961438080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_6
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 71
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5084399a654b78df0800000000000000
+      internalID: -177975375952656379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_7
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 70
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ab504d19cfec060800000000000000
+      internalID: 6975790576101079601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_8
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 70
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b2512662892a200800000000000000
+      internalID: 189881424924715805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_9
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 54
+        width: 51
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08013f9f767612a40800000000000000
+      internalID: 5341664329310867584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_10
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 70
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1a7544dd3b47130800000000000000
+      internalID: 3563670968072642995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc526fbc1abd0020800000000000000
+      internalID: 2309706816543677661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_12
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 71
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd387c812b87b5550800000000000000
+      internalID: 6150642422419784671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_13
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 71
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55c27c2110747180800000000000000
+      internalID: -9118540126455937698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_14
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 108
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd528f39f1b3cb890800000000000000
+      internalID: -7441007477510363681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_15
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 70
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6148bf71011599dc0800000000000000
+      internalID: -3631782494933908458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_16
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 55
+        width: 31
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9455401f01c07d0800000000000000
+      internalID: -2950965028488656407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_17
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 70
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4703a782c41ca5180800000000000000
+      internalID: -9125769162072117132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_18
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 70
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b416625f4da1860800000000000000
+      internalID: 7501542278714968927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_19
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 71
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cced37ac99e05b7f0800000000000000
+      internalID: -597555321867346228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_20
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 71
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f636edb8cc5ee260800000000000000
+      internalID: 7128737277423269623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_21
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 70
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184195095a6a10b60800000000000000
+      internalID: 7710627267056571521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_jungle_beats_22
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 54
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91041206a84adddc0800000000000000
+      internalID: -3612550411856035815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      logo_jungle_beats_0: 8963656211078605894
+      logo_jungle_beats_1: -8905947623452567536
+      logo_jungle_beats_10: 3563670968072642995
+      logo_jungle_beats_11: 2309706816543677661
+      logo_jungle_beats_12: 6150642422419784671
+      logo_jungle_beats_13: -9118540126455937698
+      logo_jungle_beats_14: -7441007477510363681
+      logo_jungle_beats_15: -3631782494933908458
+      logo_jungle_beats_16: -2950965028488656407
+      logo_jungle_beats_17: -9125769162072117132
+      logo_jungle_beats_18: 7501542278714968927
+      logo_jungle_beats_19: -597555321867346228
+      logo_jungle_beats_2: 8667132241817860288
+      logo_jungle_beats_20: 7128737277423269623
+      logo_jungle_beats_21: 7710627267056571521
+      logo_jungle_beats_22: -3612550411856035815
+      logo_jungle_beats_3: 8921254595214028087
+      logo_jungle_beats_4: 8491941672880417241
+      logo_jungle_beats_5: -2218957910961438080
+      logo_jungle_beats_6: -177975375952656379
+      logo_jungle_beats_7: 6975790576101079601
+      logo_jungle_beats_8: 189881424924715805
+      logo_jungle_beats_9: 5341664329310867584
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

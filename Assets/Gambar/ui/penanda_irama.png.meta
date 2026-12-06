@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 3f2137883cf0fba46a51dad240a81168
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3194946919366783254
+    second: penanda_irama_0
+  - first:
+      213: -5109719802752223123
+    second: penanda_irama_1
+  - first:
+      213: 7313515179326780635
+    second: penanda_irama_2
+  - first:
+      213: -6902543222700937382
+    second: penanda_irama_3
+  - first:
+      213: -3875845360983466043
+    second: penanda_irama_4
+  - first:
+      213: -8061952917010592358
+    second: penanda_irama_5
+  - first:
+      213: -2508046076116141914
+    second: penanda_irama_6
+  - first:
+      213: 2363352576816594479
+    second: penanda_irama_7
+  - first:
+      213: 6806118713287196782
+    second: penanda_irama_8
+  - first:
+      213: 8304229146228844421
+    second: penanda_irama_9
+  - first:
+      213: 5440424296422633482
+    second: penanda_irama_10
+  - first:
+      213: -6123050460317849013
+    second: penanda_irama_11
+  - first:
+      213: 5240898259640220922
+    second: penanda_irama_12
+  - first:
+      213: -7366751051675552578
+    second: penanda_irama_13
+  - first:
+      213: 4574433567907220171
+    second: penanda_irama_14
+  - first:
+      213: 8388556586301353915
+    second: penanda_irama_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penanda_irama_0
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 406
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee0ae254b449a3d0800000000000000
+      internalID: -3194946919366783254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_1
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 442
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68bc2f69e0a619b0800000000000000
+      internalID: -5109719802752223123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 434
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd433339e43de7560800000000000000
+      internalID: 7313515179326780635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 391
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f612c928d3530a0800000000000000
+      internalID: -6902543222700937382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 347
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf1c36ed2b363ac0800000000000000
+      internalID: -3875845360983466043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 133
+        width: 246
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dc8a939803e1090800000000000000
+      internalID: -8061952917010592358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_6
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 326
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8f8c8c161a13dd0800000000000000
+      internalID: -2508046076116141914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_7
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 272
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e3824a5a05cc020800000000000000
+      internalID: 2363352576816594479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_8
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 200
+        width: 37
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e604f9cc8e0347e50800000000000000
+      internalID: 6806118713287196782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 186
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5876a6a296c8e3370800000000000000
+      internalID: 8304229146228844421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_10
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 108
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00fcafa215408b40800000000000000
+      internalID: 5440424296422633482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 119
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a66f23c0e860ba0800000000000000
+      internalID: -6123050460317849013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 55
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc71dd13396bb840800000000000000
+      internalID: 5240898259640220922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_13
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 33
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4b42003fa04c990800000000000000
+      internalID: -7366751051675552578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_14
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 34
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca8bb7f717ab7f30800000000000000
+      internalID: 4574433567907220171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penanda_irama_15
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 61
+        width: 61
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf61c055c32a6470800000000000000
+      internalID: 8388556586301353915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penanda_irama_0: -3194946919366783254
+      penanda_irama_1: -5109719802752223123
+      penanda_irama_10: 5440424296422633482
+      penanda_irama_11: -6123050460317849013
+      penanda_irama_12: 5240898259640220922
+      penanda_irama_13: -7366751051675552578
+      penanda_irama_14: 4574433567907220171
+      penanda_irama_15: 8388556586301353915
+      penanda_irama_2: 7313515179326780635
+      penanda_irama_3: -6902543222700937382
+      penanda_irama_4: -3875845360983466043
+      penanda_irama_5: -8061952917010592358
+      penanda_irama_6: -2508046076116141914
+      penanda_irama_7: 2363352576816594479
+      penanda_irama_8: 6806118713287196782
+      penanda_irama_9: 8304229146228844421
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

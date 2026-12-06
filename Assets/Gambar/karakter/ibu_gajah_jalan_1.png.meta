@@ -1,0 +1,1562 @@
+fileFormatVersion: 2
+guid: 4933c210a7696e24d9fe34735a0d9f34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8005844026796997474
+    second: ibu_gajah_jalan_1_0
+  - first:
+      213: 5390480314118389023
+    second: ibu_gajah_jalan_1_1
+  - first:
+      213: -6037681744018639873
+    second: ibu_gajah_jalan_1_2
+  - first:
+      213: 4585570075869106954
+    second: ibu_gajah_jalan_1_3
+  - first:
+      213: -5297605133529851518
+    second: ibu_gajah_jalan_1_4
+  - first:
+      213: -577503573151832320
+    second: ibu_gajah_jalan_1_5
+  - first:
+      213: -7240274762141298573
+    second: ibu_gajah_jalan_1_6
+  - first:
+      213: 7598219074138705450
+    second: ibu_gajah_jalan_1_7
+  - first:
+      213: 625830769243711007
+    second: ibu_gajah_jalan_1_8
+  - first:
+      213: -274211277418405867
+    second: ibu_gajah_jalan_1_9
+  - first:
+      213: -6345130200477280664
+    second: ibu_gajah_jalan_1_10
+  - first:
+      213: 3872912680268756961
+    second: ibu_gajah_jalan_1_11
+  - first:
+      213: 3403505081166726408
+    second: ibu_gajah_jalan_1_12
+  - first:
+      213: 2227909670226282066
+    second: ibu_gajah_jalan_1_13
+  - first:
+      213: -2119256522687608888
+    second: ibu_gajah_jalan_1_14
+  - first:
+      213: -899127892847007212
+    second: ibu_gajah_jalan_1_15
+  - first:
+      213: 825893815172232423
+    second: ibu_gajah_jalan_1_16
+  - first:
+      213: 8221809239385800897
+    second: ibu_gajah_jalan_1_17
+  - first:
+      213: -1977325018640153308
+    second: ibu_gajah_jalan_1_18
+  - first:
+      213: -8891451082702933117
+    second: ibu_gajah_jalan_1_19
+  - first:
+      213: -3064530935484466218
+    second: ibu_gajah_jalan_1_20
+  - first:
+      213: -3427159976269291828
+    second: ibu_gajah_jalan_1_21
+  - first:
+      213: 8379277174337175031
+    second: ibu_gajah_jalan_1_22
+  - first:
+      213: 5894738438159071566
+    second: ibu_gajah_jalan_1_23
+  - first:
+      213: -1044936774976893005
+    second: ibu_gajah_jalan_1_24
+  - first:
+      213: -1303906433275846631
+    second: ibu_gajah_jalan_1_25
+  - first:
+      213: 8911868131876804383
+    second: ibu_gajah_jalan_1_26
+  - first:
+      213: 1556975635150290633
+    second: ibu_gajah_jalan_1_27
+  - first:
+      213: -4951046635616636833
+    second: ibu_gajah_jalan_1_28
+  - first:
+      213: -7860236185442258090
+    second: ibu_gajah_jalan_1_29
+  - first:
+      213: -4776321470742242138
+    second: ibu_gajah_jalan_1_30
+  - first:
+      213: 6668531948478274649
+    second: ibu_gajah_jalan_1_31
+  - first:
+      213: 3378197587812832825
+    second: ibu_gajah_jalan_1_32
+  - first:
+      213: -8241628664107287518
+    second: ibu_gajah_jalan_1_33
+  - first:
+      213: -8344829399443954879
+    second: ibu_gajah_jalan_1_34
+  - first:
+      213: 3799325603160139528
+    second: ibu_gajah_jalan_1_35
+  - first:
+      213: -51524220464782014
+    second: ibu_gajah_jalan_1_36
+  - first:
+      213: 6285818375114870094
+    second: ibu_gajah_jalan_1_37
+  - first:
+      213: -7204319385734891232
+    second: ibu_gajah_jalan_1_38
+  - first:
+      213: 719804138431620125
+    second: ibu_gajah_jalan_1_39
+  - first:
+      213: -3633984737082522886
+    second: ibu_gajah_jalan_1_40
+  - first:
+      213: -1207453765052123377
+    second: ibu_gajah_jalan_1_41
+  - first:
+      213: 1142607751283207948
+    second: ibu_gajah_jalan_1_42
+  - first:
+      213: -9151184381349616124
+    second: ibu_gajah_jalan_1_43
+  - first:
+      213: -6092117080333924899
+    second: ibu_gajah_jalan_1_44
+  - first:
+      213: 7545147355000892726
+    second: ibu_gajah_jalan_1_45
+  - first:
+      213: 357881201404637995
+    second: ibu_gajah_jalan_1_46
+  - first:
+      213: -2474409499827436803
+    second: ibu_gajah_jalan_1_47
+  - first:
+      213: 3669672569847721595
+    second: ibu_gajah_jalan_1_48
+  - first:
+      213: -2679417239444353174
+    second: ibu_gajah_jalan_1_49
+  - first:
+      213: -3158177815333612547
+    second: ibu_gajah_jalan_1_50
+  - first:
+      213: -2783913302438978129
+    second: ibu_gajah_jalan_1_51
+  - first:
+      213: -4674586585841725863
+    second: ibu_gajah_jalan_1_52
+  - first:
+      213: 4846096857926186256
+    second: ibu_gajah_jalan_1_53
+  - first:
+      213: 8083819510578081079
+    second: ibu_gajah_jalan_1_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_0
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 958
+        width: 82
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94059f364785e090800000000000000
+      internalID: -8005844026796997474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_1
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 982
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d33c32945deca40800000000000000
+      internalID: 5390480314118389023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_2
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 937
+        width: 242
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff378ec5178d53ca0800000000000000
+      internalID: -6037681744018639873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_3
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1008
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03d6d840b733af30800000000000000
+      internalID: 4585570075869106954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 938
+        width: 87
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289daafe2302b76b0800000000000000
+      internalID: -5297605133529851518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_5
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 964
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00724c95f8b4cf7f0800000000000000
+      internalID: -577503573151832320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_6
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 988
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3709756e670658b90800000000000000
+      internalID: -7240274762141298573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_7
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 978
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e82a7adfb427960800000000000000
+      internalID: 7598219074138705450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_8
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 964
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16e742d4c56fa800800000000000000
+      internalID: 625830769243711007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 937
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510e118cb4ec13cf0800000000000000
+      internalID: -274211277418405867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_10
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 955
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d2fa53b191f7a0800000000000000
+      internalID: -6345130200477280664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_11
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 931
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7768920995fb530800000000000000
+      internalID: 3872912680268756961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_12
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 942
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8050e2ab6ddab3f20800000000000000
+      internalID: 3403505081166726408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_13
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 939
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256ce758a002bee10800000000000000
+      internalID: 2227909670226282066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_14
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 937
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c78641cb63e692e0800000000000000
+      internalID: -2119256522687608888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_15
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 937
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a653bf1f7a583f0800000000000000
+      internalID: -899127892847007212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_16
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 934
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e478839c0a267b00800000000000000
+      internalID: 825893815172232423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_17
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 927
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c08d9431fbb91270800000000000000
+      internalID: 8221809239385800897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_18
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 937
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42506723f512f84e0800000000000000
+      internalID: -1977325018640153308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_19
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 941
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383bab569583b9480800000000000000
+      internalID: -8891451082702933117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_20
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 1147
+        height: 941
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbb04bc9599875d0800000000000000
+      internalID: -3064530935484466218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 903
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce5802d8284070d0800000000000000
+      internalID: -3427159976269291828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_22
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 905
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdf7ead13c294470800000000000000
+      internalID: 8379277174337175031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_23
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 911
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49ff4ab0615ec150800000000000000
+      internalID: 5894738438159071566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_24
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 901
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf82ca1a83af71f0800000000000000
+      internalID: -1044936774976893005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 642
+        width: 180
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9102f30e10897ede0800000000000000
+      internalID: -1303906433275846631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_26
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 682
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1714ad49d05dab70800000000000000
+      internalID: 8911868131876804383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 114
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce3219471d7b9510800000000000000
+      internalID: 1556975635150290633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_28
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 612
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f507da111595a4bb0800000000000000
+      internalID: -4951046635616636833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 626
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653fa0ca5d4dae290800000000000000
+      internalID: -7860236185442258090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_30
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 626
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac565bade817bdb0800000000000000
+      internalID: -4776321470742242138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_31
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 634
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c146ac9726b8c50800000000000000
+      internalID: 6668531948478274649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_32
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 544
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9365aa2cec4c1ee20800000000000000
+      internalID: 3378197587812832825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_33
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 529
+        width: 24
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c3531656adf9d80800000000000000
+      internalID: -8241628664107287518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_34
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 576
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14328eebfd5313c80800000000000000
+      internalID: -8344829399443954879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341
+        width: 5
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8072862a18ae9b430800000000000000
+      internalID: 3799325603160139528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 296
+        width: 41
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2452ed59ef2f84ff0800000000000000
+      internalID: -51524220464782014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_37
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 109
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d485b2286bb3750800000000000000
+      internalID: 6285818375114870094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_38
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 111
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029bfc450bd150c90800000000000000
+      internalID: -7204319385734891232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_39
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 102
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14a21bdc024df900800000000000000
+      internalID: 719804138431620125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_40
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 113
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af24103a22e719dc0800000000000000
+      internalID: -3633984737082522886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_41
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 93
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f073c53b2334e3fe0800000000000000
+      internalID: -1207453765052123377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_42
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fe7dc22bb5bdf00800000000000000
+      internalID: 1142607751283207948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_43
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406ad8b4a46700180800000000000000
+      internalID: -9151184381349616124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_44
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd54b98fac3747ba0800000000000000
+      internalID: -6092117080333924899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_45
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 57
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d6ec02b8fb5b860800000000000000
+      internalID: 7545147355000892726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_46
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 81
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2373897e0377f400800000000000000
+      internalID: 357881201404637995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_47
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 66
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df20fed7ba129add0800000000000000
+      internalID: -2474409499827436803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_48
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 63
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ea4cf62cb4de230800000000000000
+      internalID: 3669672569847721595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_49
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 59
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f8cd5873cc0dad0800000000000000
+      internalID: -2679417239444353174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_50
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 52
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3558b7206eb24d0800000000000000
+      internalID: -3158177815333612547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_51
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 49
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadd3aae99d8d59d0800000000000000
+      internalID: -2783913302438978129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_52
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 49
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e09176448802fb0800000000000000
+      internalID: -4674586585841725863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_53
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 2
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015b3d3aa6bc04340800000000000000
+      internalID: 4846096857926186256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ibu_gajah_jalan_1_54
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 0
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73de064d30f7f2070800000000000000
+      internalID: 8083819510578081079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ibu_gajah_jalan_1_0: -8005844026796997474
+      ibu_gajah_jalan_1_1: 5390480314118389023
+      ibu_gajah_jalan_1_10: -6345130200477280664
+      ibu_gajah_jalan_1_11: 3872912680268756961
+      ibu_gajah_jalan_1_12: 3403505081166726408
+      ibu_gajah_jalan_1_13: 2227909670226282066
+      ibu_gajah_jalan_1_14: -2119256522687608888
+      ibu_gajah_jalan_1_15: -899127892847007212
+      ibu_gajah_jalan_1_16: 825893815172232423
+      ibu_gajah_jalan_1_17: 8221809239385800897
+      ibu_gajah_jalan_1_18: -1977325018640153308
+      ibu_gajah_jalan_1_19: -8891451082702933117
+      ibu_gajah_jalan_1_2: -6037681744018639873
+      ibu_gajah_jalan_1_20: -3064530935484466218
+      ibu_gajah_jalan_1_21: -3427159976269291828
+      ibu_gajah_jalan_1_22: 8379277174337175031
+      ibu_gajah_jalan_1_23: 5894738438159071566
+      ibu_gajah_jalan_1_24: -1044936774976893005
+      ibu_gajah_jalan_1_25: -1303906433275846631
+      ibu_gajah_jalan_1_26: 8911868131876804383
+      ibu_gajah_jalan_1_27: 1556975635150290633
+      ibu_gajah_jalan_1_28: -4951046635616636833
+      ibu_gajah_jalan_1_29: -7860236185442258090
+      ibu_gajah_jalan_1_3: 4585570075869106954
+      ibu_gajah_jalan_1_30: -4776321470742242138
+      ibu_gajah_jalan_1_31: 6668531948478274649
+      ibu_gajah_jalan_1_32: 3378197587812832825
+      ibu_gajah_jalan_1_33: -8241628664107287518
+      ibu_gajah_jalan_1_34: -8344829399443954879
+      ibu_gajah_jalan_1_35: 3799325603160139528
+      ibu_gajah_jalan_1_36: -51524220464782014
+      ibu_gajah_jalan_1_37: 6285818375114870094
+      ibu_gajah_jalan_1_38: -7204319385734891232
+      ibu_gajah_jalan_1_39: 719804138431620125
+      ibu_gajah_jalan_1_4: -5297605133529851518
+      ibu_gajah_jalan_1_40: -3633984737082522886
+      ibu_gajah_jalan_1_41: -1207453765052123377
+      ibu_gajah_jalan_1_42: 1142607751283207948
+      ibu_gajah_jalan_1_43: -9151184381349616124
+      ibu_gajah_jalan_1_44: -6092117080333924899
+      ibu_gajah_jalan_1_45: 7545147355000892726
+      ibu_gajah_jalan_1_46: 357881201404637995
+      ibu_gajah_jalan_1_47: -2474409499827436803
+      ibu_gajah_jalan_1_48: 3669672569847721595
+      ibu_gajah_jalan_1_49: -2679417239444353174
+      ibu_gajah_jalan_1_5: -577503573151832320
+      ibu_gajah_jalan_1_50: -3158177815333612547
+      ibu_gajah_jalan_1_51: -2783913302438978129
+      ibu_gajah_jalan_1_52: -4674586585841725863
+      ibu_gajah_jalan_1_53: 4846096857926186256
+      ibu_gajah_jalan_1_54: 8083819510578081079
+      ibu_gajah_jalan_1_6: -7240274762141298573
+      ibu_gajah_jalan_1_7: 7598219074138705450
+      ibu_gajah_jalan_1_8: 625830769243711007
+      ibu_gajah_jalan_1_9: -274211277418405867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
