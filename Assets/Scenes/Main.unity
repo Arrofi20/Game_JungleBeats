@@ -794,7 +794,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &86153393
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4262,7 +4262,7 @@ RectTransform:
   m_Father: {fileID: 726045317}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0.85, y: 1}
   m_AnchoredPosition: {x: 5.5, y: 0}
   m_SizeDelta: {x: -1, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -5066,7 +5066,7 @@ MonoBehaviour:
   - name: nada_kunci_4
     clip: {fileID: 8300000, guid: f7cc1a7653aec084ea86d16d000d5024, type: 3}
   sfxVolume: 1
-  musicVolume: 0.5
+  musicVolume: 0.8
   musicOn: 1
 --- !u!114 &802639295
 MonoBehaviour:
@@ -7346,7 +7346,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1130237508
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9740,8 +9740,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1775525559}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.85, y: 0}
+  m_AnchorMax: {x: 0.85, y: 1}
   m_AnchoredPosition: {x: 26, y: 0}
   m_SizeDelta: {x: 52, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}

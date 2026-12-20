@@ -1,0 +1,5410 @@
+fileFormatVersion: 2
+guid: 6c87cb0cebcc1634fbd08a8c6536a43d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5025969587059803396
+    second: Cursor Jungle Beats Mama Elephant's Journey_0
+  - first:
+      213: 1219178188707364372
+    second: Cursor Jungle Beats Mama Elephant's Journey_1
+  - first:
+      213: -1138589908457361364
+    second: Cursor Jungle Beats Mama Elephant's Journey_2
+  - first:
+      213: -8545872273341887858
+    second: Cursor Jungle Beats Mama Elephant's Journey_3
+  - first:
+      213: 1117635234840139637
+    second: Cursor Jungle Beats Mama Elephant's Journey_4
+  - first:
+      213: 8838906204525988330
+    second: Cursor Jungle Beats Mama Elephant's Journey_5
+  - first:
+      213: -4491362113651148592
+    second: Cursor Jungle Beats Mama Elephant's Journey_6
+  - first:
+      213: -6142071528979011684
+    second: Cursor Jungle Beats Mama Elephant's Journey_7
+  - first:
+      213: 9195633854640604392
+    second: Cursor Jungle Beats Mama Elephant's Journey_8
+  - first:
+      213: 2886542908260629311
+    second: Cursor Jungle Beats Mama Elephant's Journey_9
+  - first:
+      213: -1067386172961597621
+    second: Cursor Jungle Beats Mama Elephant's Journey_10
+  - first:
+      213: -2468824634496419628
+    second: Cursor Jungle Beats Mama Elephant's Journey_11
+  - first:
+      213: -2792200168989240228
+    second: Cursor Jungle Beats Mama Elephant's Journey_12
+  - first:
+      213: 3468476391905551802
+    second: Cursor Jungle Beats Mama Elephant's Journey_13
+  - first:
+      213: 6925957505126169427
+    second: Cursor Jungle Beats Mama Elephant's Journey_14
+  - first:
+      213: 6714324658212114903
+    second: Cursor Jungle Beats Mama Elephant's Journey_15
+  - first:
+      213: -7893544369391586911
+    second: Cursor Jungle Beats Mama Elephant's Journey_16
+  - first:
+      213: -2109888863596909176
+    second: Cursor Jungle Beats Mama Elephant's Journey_17
+  - first:
+      213: 2479738533788032051
+    second: Cursor Jungle Beats Mama Elephant's Journey_18
+  - first:
+      213: 647025236063743963
+    second: Cursor Jungle Beats Mama Elephant's Journey_19
+  - first:
+      213: 6736228168024811566
+    second: Cursor Jungle Beats Mama Elephant's Journey_20
+  - first:
+      213: 7932368439751064354
+    second: Cursor Jungle Beats Mama Elephant's Journey_21
+  - first:
+      213: -7675657256414229373
+    second: Cursor Jungle Beats Mama Elephant's Journey_22
+  - first:
+      213: -5319875240931138595
+    second: Cursor Jungle Beats Mama Elephant's Journey_23
+  - first:
+      213: 6807855603241864470
+    second: Cursor Jungle Beats Mama Elephant's Journey_24
+  - first:
+      213: 243275920276265536
+    second: Cursor Jungle Beats Mama Elephant's Journey_25
+  - first:
+      213: -2793987024532879246
+    second: Cursor Jungle Beats Mama Elephant's Journey_26
+  - first:
+      213: 7024298657253959199
+    second: Cursor Jungle Beats Mama Elephant's Journey_27
+  - first:
+      213: -4090253057218071678
+    second: Cursor Jungle Beats Mama Elephant's Journey_28
+  - first:
+      213: 3782775272542203700
+    second: Cursor Jungle Beats Mama Elephant's Journey_29
+  - first:
+      213: 2219841018110057626
+    second: Cursor Jungle Beats Mama Elephant's Journey_30
+  - first:
+      213: -4021861791204439893
+    second: Cursor Jungle Beats Mama Elephant's Journey_31
+  - first:
+      213: -5083856509226229980
+    second: Cursor Jungle Beats Mama Elephant's Journey_32
+  - first:
+      213: 7118352192023881607
+    second: Cursor Jungle Beats Mama Elephant's Journey_33
+  - first:
+      213: -586773508379740845
+    second: Cursor Jungle Beats Mama Elephant's Journey_34
+  - first:
+      213: 7208147308761796858
+    second: Cursor Jungle Beats Mama Elephant's Journey_35
+  - first:
+      213: -6593084495111779840
+    second: Cursor Jungle Beats Mama Elephant's Journey_36
+  - first:
+      213: -9140927473703098558
+    second: Cursor Jungle Beats Mama Elephant's Journey_37
+  - first:
+      213: 4744243200383303626
+    second: Cursor Jungle Beats Mama Elephant's Journey_38
+  - first:
+      213: -600681398920797692
+    second: Cursor Jungle Beats Mama Elephant's Journey_39
+  - first:
+      213: 4862668390561484938
+    second: Cursor Jungle Beats Mama Elephant's Journey_40
+  - first:
+      213: 2624465451851890318
+    second: Cursor Jungle Beats Mama Elephant's Journey_41
+  - first:
+      213: 2850672706174905010
+    second: Cursor Jungle Beats Mama Elephant's Journey_42
+  - first:
+      213: -5621726007733278528
+    second: Cursor Jungle Beats Mama Elephant's Journey_43
+  - first:
+      213: 373149055443315517
+    second: Cursor Jungle Beats Mama Elephant's Journey_44
+  - first:
+      213: 7337296222374333293
+    second: Cursor Jungle Beats Mama Elephant's Journey_45
+  - first:
+      213: -6623425096498304894
+    second: Cursor Jungle Beats Mama Elephant's Journey_46
+  - first:
+      213: -3683667107549914134
+    second: Cursor Jungle Beats Mama Elephant's Journey_47
+  - first:
+      213: -6830299140245609440
+    second: Cursor Jungle Beats Mama Elephant's Journey_48
+  - first:
+      213: -4842123231319786082
+    second: Cursor Jungle Beats Mama Elephant's Journey_49
+  - first:
+      213: -1410967733496505210
+    second: Cursor Jungle Beats Mama Elephant's Journey_50
+  - first:
+      213: -2081548363135776095
+    second: Cursor Jungle Beats Mama Elephant's Journey_51
+  - first:
+      213: 1779476065068881837
+    second: Cursor Jungle Beats Mama Elephant's Journey_52
+  - first:
+      213: -3828060744158182960
+    second: Cursor Jungle Beats Mama Elephant's Journey_53
+  - first:
+      213: -2893262979859457514
+    second: Cursor Jungle Beats Mama Elephant's Journey_54
+  - first:
+      213: -2698713930095646233
+    second: Cursor Jungle Beats Mama Elephant's Journey_55
+  - first:
+      213: -3458666061645196544
+    second: Cursor Jungle Beats Mama Elephant's Journey_56
+  - first:
+      213: -8636534869951891914
+    second: Cursor Jungle Beats Mama Elephant's Journey_57
+  - first:
+      213: 9107548375906153803
+    second: Cursor Jungle Beats Mama Elephant's Journey_58
+  - first:
+      213: -7086264914402557926
+    second: Cursor Jungle Beats Mama Elephant's Journey_59
+  - first:
+      213: -2186522577997218727
+    second: Cursor Jungle Beats Mama Elephant's Journey_60
+  - first:
+      213: -7346860034189841178
+    second: Cursor Jungle Beats Mama Elephant's Journey_61
+  - first:
+      213: -456184750714001332
+    second: Cursor Jungle Beats Mama Elephant's Journey_62
+  - first:
+      213: 7009418838036699004
+    second: Cursor Jungle Beats Mama Elephant's Journey_63
+  - first:
+      213: 3146773694644643254
+    second: Cursor Jungle Beats Mama Elephant's Journey_64
+  - first:
+      213: 8416679330502373206
+    second: Cursor Jungle Beats Mama Elephant's Journey_65
+  - first:
+      213: -8562681041185493345
+    second: Cursor Jungle Beats Mama Elephant's Journey_66
+  - first:
+      213: -2765538080187872187
+    second: Cursor Jungle Beats Mama Elephant's Journey_67
+  - first:
+      213: -3529457202724425638
+    second: Cursor Jungle Beats Mama Elephant's Journey_68
+  - first:
+      213: -3680108409240444893
+    second: Cursor Jungle Beats Mama Elephant's Journey_69
+  - first:
+      213: -735699254033660110
+    second: Cursor Jungle Beats Mama Elephant's Journey_70
+  - first:
+      213: -5468498084539496491
+    second: Cursor Jungle Beats Mama Elephant's Journey_71
+  - first:
+      213: 5749417523797130526
+    second: Cursor Jungle Beats Mama Elephant's Journey_72
+  - first:
+      213: 2098642924763855465
+    second: Cursor Jungle Beats Mama Elephant's Journey_73
+  - first:
+      213: 801477620844989565
+    second: Cursor Jungle Beats Mama Elephant's Journey_74
+  - first:
+      213: 3353598082454208465
+    second: Cursor Jungle Beats Mama Elephant's Journey_75
+  - first:
+      213: -4029158551556404589
+    second: Cursor Jungle Beats Mama Elephant's Journey_76
+  - first:
+      213: -4657191994912938525
+    second: Cursor Jungle Beats Mama Elephant's Journey_77
+  - first:
+      213: -5777741550023250120
+    second: Cursor Jungle Beats Mama Elephant's Journey_78
+  - first:
+      213: -1333592715423108473
+    second: Cursor Jungle Beats Mama Elephant's Journey_79
+  - first:
+      213: 2172579206158734307
+    second: Cursor Jungle Beats Mama Elephant's Journey_80
+  - first:
+      213: 449701401700461344
+    second: Cursor Jungle Beats Mama Elephant's Journey_81
+  - first:
+      213: -5054907123543436296
+    second: Cursor Jungle Beats Mama Elephant's Journey_82
+  - first:
+      213: -1316790674401675583
+    second: Cursor Jungle Beats Mama Elephant's Journey_83
+  - first:
+      213: 8539992719489276612
+    second: Cursor Jungle Beats Mama Elephant's Journey_84
+  - first:
+      213: 6247755459900751305
+    second: Cursor Jungle Beats Mama Elephant's Journey_85
+  - first:
+      213: -6695525388896682841
+    second: Cursor Jungle Beats Mama Elephant's Journey_86
+  - first:
+      213: -5001617627535020504
+    second: Cursor Jungle Beats Mama Elephant's Journey_87
+  - first:
+      213: 5563113262341812623
+    second: Cursor Jungle Beats Mama Elephant's Journey_88
+  - first:
+      213: 9107113903232115046
+    second: Cursor Jungle Beats Mama Elephant's Journey_89
+  - first:
+      213: 244545246856328420
+    second: Cursor Jungle Beats Mama Elephant's Journey_90
+  - first:
+      213: -2031204131982418077
+    second: Cursor Jungle Beats Mama Elephant's Journey_91
+  - first:
+      213: -2893174745898454144
+    second: Cursor Jungle Beats Mama Elephant's Journey_92
+  - first:
+      213: 8875256956123210773
+    second: Cursor Jungle Beats Mama Elephant's Journey_93
+  - first:
+      213: 5480655387560612403
+    second: Cursor Jungle Beats Mama Elephant's Journey_94
+  - first:
+      213: 7264466794772356593
+    second: Cursor Jungle Beats Mama Elephant's Journey_95
+  - first:
+      213: -2094228011286404136
+    second: Cursor Jungle Beats Mama Elephant's Journey_96
+  - first:
+      213: 8140625915495278810
+    second: Cursor Jungle Beats Mama Elephant's Journey_97
+  - first:
+      213: 645273929099347345
+    second: Cursor Jungle Beats Mama Elephant's Journey_98
+  - first:
+      213: -1510497866653739410
+    second: Cursor Jungle Beats Mama Elephant's Journey_99
+  - first:
+      213: 396471288029152931
+    second: Cursor Jungle Beats Mama Elephant's Journey_100
+  - first:
+      213: -57132677100387558
+    second: Cursor Jungle Beats Mama Elephant's Journey_101
+  - first:
+      213: 5317330945780562554
+    second: Cursor Jungle Beats Mama Elephant's Journey_102
+  - first:
+      213: -1403145580980828325
+    second: Cursor Jungle Beats Mama Elephant's Journey_103
+  - first:
+      213: -7022394158410639229
+    second: Cursor Jungle Beats Mama Elephant's Journey_104
+  - first:
+      213: -4851648063600620292
+    second: Cursor Jungle Beats Mama Elephant's Journey_105
+  - first:
+      213: -5066748842377788938
+    second: Cursor Jungle Beats Mama Elephant's Journey_106
+  - first:
+      213: -1801837820646293712
+    second: Cursor Jungle Beats Mama Elephant's Journey_107
+  - first:
+      213: -7392155846883880503
+    second: Cursor Jungle Beats Mama Elephant's Journey_108
+  - first:
+      213: 3463172949085549192
+    second: Cursor Jungle Beats Mama Elephant's Journey_109
+  - first:
+      213: -1674598947408099156
+    second: Cursor Jungle Beats Mama Elephant's Journey_110
+  - first:
+      213: 3395409183913235323
+    second: Cursor Jungle Beats Mama Elephant's Journey_111
+  - first:
+      213: 7534785849683523348
+    second: Cursor Jungle Beats Mama Elephant's Journey_112
+  - first:
+      213: 4443711640837836685
+    second: Cursor Jungle Beats Mama Elephant's Journey_113
+  - first:
+      213: -7370547021220588258
+    second: Cursor Jungle Beats Mama Elephant's Journey_114
+  - first:
+      213: 8635661278827834693
+    second: Cursor Jungle Beats Mama Elephant's Journey_115
+  - first:
+      213: -8469391019843551429
+    second: Cursor Jungle Beats Mama Elephant's Journey_116
+  - first:
+      213: 3298111570734510858
+    second: Cursor Jungle Beats Mama Elephant's Journey_117
+  - first:
+      213: -2737390517785747282
+    second: Cursor Jungle Beats Mama Elephant's Journey_118
+  - first:
+      213: 2106684797051925428
+    second: Cursor Jungle Beats Mama Elephant's Journey_119
+  - first:
+      213: 1494570049429561268
+    second: Cursor Jungle Beats Mama Elephant's Journey_120
+  - first:
+      213: -5819970482769647207
+    second: Cursor Jungle Beats Mama Elephant's Journey_121
+  - first:
+      213: -6513805227144765776
+    second: Cursor Jungle Beats Mama Elephant's Journey_122
+  - first:
+      213: 457055853588408124
+    second: Cursor Jungle Beats Mama Elephant's Journey_123
+  - first:
+      213: -1163275868689135248
+    second: Cursor Jungle Beats Mama Elephant's Journey_124
+  - first:
+      213: 687394654224987829
+    second: Cursor Jungle Beats Mama Elephant's Journey_125
+  - first:
+      213: -4725570729943825098
+    second: Cursor Jungle Beats Mama Elephant's Journey_126
+  - first:
+      213: 9222789852466109704
+    second: Cursor Jungle Beats Mama Elephant's Journey_127
+  - first:
+      213: -4532262168036692114
+    second: Cursor Jungle Beats Mama Elephant's Journey_128
+  - first:
+      213: -2370300591867433822
+    second: Cursor Jungle Beats Mama Elephant's Journey_129
+  - first:
+      213: 1653854698505234305
+    second: Cursor Jungle Beats Mama Elephant's Journey_130
+  - first:
+      213: -1904098711906332826
+    second: Cursor Jungle Beats Mama Elephant's Journey_131
+  - first:
+      213: -6267941936400156320
+    second: Cursor Jungle Beats Mama Elephant's Journey_132
+  - first:
+      213: 7189870115909568843
+    second: Cursor Jungle Beats Mama Elephant's Journey_133
+  - first:
+      213: -2776540620594970860
+    second: Cursor Jungle Beats Mama Elephant's Journey_134
+  - first:
+      213: -1676853015552146529
+    second: Cursor Jungle Beats Mama Elephant's Journey_135
+  - first:
+      213: 7015155798387530904
+    second: Cursor Jungle Beats Mama Elephant's Journey_136
+  - first:
+      213: 2852880578875508886
+    second: Cursor Jungle Beats Mama Elephant's Journey_137
+  - first:
+      213: -7406837065993202742
+    second: Cursor Jungle Beats Mama Elephant's Journey_138
+  - first:
+      213: -214111259066077908
+    second: Cursor Jungle Beats Mama Elephant's Journey_139
+  - first:
+      213: -5301951350349655471
+    second: Cursor Jungle Beats Mama Elephant's Journey_140
+  - first:
+      213: 7340371775712181071
+    second: Cursor Jungle Beats Mama Elephant's Journey_141
+  - first:
+      213: 8212715940579059983
+    second: Cursor Jungle Beats Mama Elephant's Journey_142
+  - first:
+      213: -1872033895392868665
+    second: Cursor Jungle Beats Mama Elephant's Journey_143
+  - first:
+      213: -608947473294366152
+    second: Cursor Jungle Beats Mama Elephant's Journey_144
+  - first:
+      213: 7999917897593610699
+    second: Cursor Jungle Beats Mama Elephant's Journey_145
+  - first:
+      213: 3735832827365395094
+    second: Cursor Jungle Beats Mama Elephant's Journey_146
+  - first:
+      213: 4535251531437865400
+    second: Cursor Jungle Beats Mama Elephant's Journey_147
+  - first:
+      213: 216159189988998104
+    second: Cursor Jungle Beats Mama Elephant's Journey_148
+  - first:
+      213: 2583417741768655239
+    second: Cursor Jungle Beats Mama Elephant's Journey_149
+  - first:
+      213: -879206915675476440
+    second: Cursor Jungle Beats Mama Elephant's Journey_150
+  - first:
+      213: -4373814132045436765
+    second: Cursor Jungle Beats Mama Elephant's Journey_151
+  - first:
+      213: -1801351839415911589
+    second: Cursor Jungle Beats Mama Elephant's Journey_152
+  - first:
+      213: 8731389199721379597
+    second: Cursor Jungle Beats Mama Elephant's Journey_153
+  - first:
+      213: -4722499729376127337
+    second: Cursor Jungle Beats Mama Elephant's Journey_154
+  - first:
+      213: 5416429835812715557
+    second: Cursor Jungle Beats Mama Elephant's Journey_155
+  - first:
+      213: 7727125944587478937
+    second: Cursor Jungle Beats Mama Elephant's Journey_156
+  - first:
+      213: 112274543419612082
+    second: Cursor Jungle Beats Mama Elephant's Journey_157
+  - first:
+      213: 20156459677822878
+    second: Cursor Jungle Beats Mama Elephant's Journey_158
+  - first:
+      213: -2993003899296572198
+    second: Cursor Jungle Beats Mama Elephant's Journey_159
+  - first:
+      213: 3962921894141181271
+    second: Cursor Jungle Beats Mama Elephant's Journey_160
+  - first:
+      213: 1571184980106432167
+    second: Cursor Jungle Beats Mama Elephant's Journey_161
+  - first:
+      213: -7194644191873645703
+    second: Cursor Jungle Beats Mama Elephant's Journey_162
+  - first:
+      213: -7061108532971436990
+    second: Cursor Jungle Beats Mama Elephant's Journey_163
+  - first:
+      213: 7508237138029528908
+    second: Cursor Jungle Beats Mama Elephant's Journey_164
+  - first:
+      213: -7978244245460893651
+    second: Cursor Jungle Beats Mama Elephant's Journey_165
+  - first:
+      213: 6992996426026697843
+    second: Cursor Jungle Beats Mama Elephant's Journey_166
+  - first:
+      213: -8849002768685498074
+    second: Cursor Jungle Beats Mama Elephant's Journey_167
+  - first:
+      213: 6422413250028286009
+    second: Cursor Jungle Beats Mama Elephant's Journey_168
+  - first:
+      213: -4130118593583819901
+    second: Cursor Jungle Beats Mama Elephant's Journey_169
+  - first:
+      213: -2316434447472014288
+    second: Cursor Jungle Beats Mama Elephant's Journey_170
+  - first:
+      213: 9210617053904378894
+    second: Cursor Jungle Beats Mama Elephant's Journey_171
+  - first:
+      213: -6093431411714899935
+    second: Cursor Jungle Beats Mama Elephant's Journey_172
+  - first:
+      213: 817819529980501835
+    second: Cursor Jungle Beats Mama Elephant's Journey_173
+  - first:
+      213: -9121491374384138001
+    second: Cursor Jungle Beats Mama Elephant's Journey_174
+  - first:
+      213: -2393858219432216595
+    second: Cursor Jungle Beats Mama Elephant's Journey_175
+  - first:
+      213: 5033614712559699824
+    second: Cursor Jungle Beats Mama Elephant's Journey_176
+  - first:
+      213: 740723545656313798
+    second: Cursor Jungle Beats Mama Elephant's Journey_177
+  - first:
+      213: -6830672831197863993
+    second: Cursor Jungle Beats Mama Elephant's Journey_178
+  - first:
+      213: -6469326752295566005
+    second: Cursor Jungle Beats Mama Elephant's Journey_179
+  - first:
+      213: 7170499304583833550
+    second: Cursor Jungle Beats Mama Elephant's Journey_180
+  - first:
+      213: 2927824602631992189
+    second: Cursor Jungle Beats Mama Elephant's Journey_181
+  - first:
+      213: -3200401223133571763
+    second: Cursor Jungle Beats Mama Elephant's Journey_182
+  - first:
+      213: -3533497827898277133
+    second: Cursor Jungle Beats Mama Elephant's Journey_183
+  - first:
+      213: 1197649036186037840
+    second: Cursor Jungle Beats Mama Elephant's Journey_184
+  - first:
+      213: 4704514099931681060
+    second: Cursor Jungle Beats Mama Elephant's Journey_185
+  - first:
+      213: 2155720855314970325
+    second: Cursor Jungle Beats Mama Elephant's Journey_186
+  - first:
+      213: -4404707838356451727
+    second: Cursor Jungle Beats Mama Elephant's Journey_187
+  - first:
+      213: -5697251014204689223
+    second: Cursor Jungle Beats Mama Elephant's Journey_188
+  - first:
+      213: -7673879684929529307
+    second: Cursor Jungle Beats Mama Elephant's Journey_189
+  - first:
+      213: 7853589612189439601
+    second: Cursor Jungle Beats Mama Elephant's Journey_190
+  - first:
+      213: -4414660914595942046
+    second: Cursor Jungle Beats Mama Elephant's Journey_191
+  - first:
+      213: 9155601409545220277
+    second: Cursor Jungle Beats Mama Elephant's Journey_192
+  - first:
+      213: 8537369873214840006
+    second: Cursor Jungle Beats Mama Elephant's Journey_193
+  - first:
+      213: -8771186014289694917
+    second: Cursor Jungle Beats Mama Elephant's Journey_194
+  - first:
+      213: 4802443805791168134
+    second: Cursor Jungle Beats Mama Elephant's Journey_195
+  - first:
+      213: 5509991350424721655
+    second: Cursor Jungle Beats Mama Elephant's Journey_196
+  - first:
+      213: -4117261443393504554
+    second: Cursor Jungle Beats Mama Elephant's Journey_197
+  - first:
+      213: 7209766366709656069
+    second: Cursor Jungle Beats Mama Elephant's Journey_198
+  - first:
+      213: -3704003814424503033
+    second: Cursor Jungle Beats Mama Elephant's Journey_199
+  - first:
+      213: 3069029669929263004
+    second: Cursor Jungle Beats Mama Elephant's Journey_200
+  - first:
+      213: 6180505866635163712
+    second: Cursor Jungle Beats Mama Elephant's Journey_201
+  - first:
+      213: -3383273196708214106
+    second: Cursor Jungle Beats Mama Elephant's Journey_202
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 7
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405cd90f5b4dfb540800000000000000
+      internalID: 5025969587059803396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1002
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e7ec76a146be010800000000000000
+      internalID: 1219178188707364372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_2
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 969
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20fd81c28ae230f0800000000000000
+      internalID: -1138589908457361364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1010
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ac8930276f66980800000000000000
+      internalID: -8545872273341887858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_4
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1019
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5775b191353a28f00800000000000000
+      internalID: 1117635234840139637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_5
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1016
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae984cbcc5a1aaa70800000000000000
+      internalID: 8838906204525988330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1015
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8fc2234f97ba1c0800000000000000
+      internalID: -4491362113651148592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1017
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c976a2a8c7af2caa0800000000000000
+      internalID: -6142071528979011684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_8
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1015
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4c86e25447d9f70800000000000000
+      internalID: 9195633854640604392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_9
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1014
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b3cc34b7f0f0820800000000000000
+      internalID: 2886542908260629311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_10
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 997
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47d5725ee1ef21f0800000000000000
+      internalID: -1067386172961597621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_11
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1013
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d87b184319fcbdd0800000000000000
+      internalID: -2468824634496419628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_12
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1017
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c545c917dbc1049d0800000000000000
+      internalID: -2792200168989240228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_13
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1013
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5eb53d6e0822030800000000000000
+      internalID: 3468476391905551802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_14
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 896
+        width: 126
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bfe76d7a1fd1060800000000000000
+      internalID: 6925957505126169427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_15
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1018
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1116fd3b21e2d50800000000000000
+      internalID: 6714324658212114903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_16
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1000
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a131a3c73f747290800000000000000
+      internalID: -7893544369391586911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_17
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 928
+        width: 25
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88de0c9d14b28b2e0800000000000000
+      internalID: -2109888863596909176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_18
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 991
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c984aee0dc96220800000000000000
+      internalID: 2479738533788032051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_19
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1008
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfea4c2602baf800800000000000000
+      internalID: 647025236063743963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_20
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1002
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28691924d3eb7d50800000000000000
+      internalID: 6736228168024811566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_21
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1004
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bb1e6811f651e60800000000000000
+      internalID: 7932368439751064354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_22
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1008
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cc7c584669a7590800000000000000
+      internalID: -7675657256414229373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_23
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 997
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd367ee77a10c26b0800000000000000
+      internalID: -5319875240931138595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_24
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1006
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d42610a9c5a7e50800000000000000
+      internalID: 6807855603241864470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1006
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a197a192a406300800000000000000
+      internalID: 243275920276265536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_26
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1008
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278caa7ba93c939d0800000000000000
+      internalID: -2793987024532879246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_27
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1008
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1620e599625b7160800000000000000
+      internalID: 7024298657253959199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_28
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1004
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283bf0bf3808c37c0800000000000000
+      internalID: -4090253057218071678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_29
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1001
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f6201811e1f7430800000000000000
+      internalID: 3782775272542203700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 979
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c9a4e05a57ece10800000000000000
+      internalID: 2219841018110057626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_31
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 994
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba80b87720a7f28c0800000000000000
+      internalID: -4021861791204439893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_32
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 992
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f5386b0738279b0800000000000000
+      internalID: -5083856509226229980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 991
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787e4bf9a9779c260800000000000000
+      internalID: 7118352192023881607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_34
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 995
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3557a6d5a9c5bd7f0800000000000000
+      internalID: -586773508379740845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_35
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 999
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af05f6379cb780460800000000000000
+      internalID: 7208147308761796858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_36
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 997
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a0ab65598a084a0800000000000000
+      internalID: -6593084495111779840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_37
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 991
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2476154b4e6e42180800000000000000
+      internalID: -9140927473703098558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_38
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 987
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfb8eefd00f6d140800000000000000
+      internalID: 4744243200383303626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_39
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 982
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40224224373f9a7f0800000000000000
+      internalID: -600681398920797692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_40
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 994
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8010ff332bab7340800000000000000
+      internalID: 4862668390561484938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_41
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 984
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ebae66c69fb6420800000000000000
+      internalID: 2624465451851890318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_42
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 985
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bae47609bf9f8720800000000000000
+      internalID: 2850672706174905010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_43
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 992
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8ab7c2bfd9bf1b0800000000000000
+      internalID: -5621726007733278528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_44
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 985
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba8f1c611bd2500800000000000000
+      internalID: 373149055443315517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_45
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 974
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b00722a0053d560800000000000000
+      internalID: 7337296222374333293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_46
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 976
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288afc697fdd414a0800000000000000
+      internalID: -6623425096498304894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_47
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 976
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb52b7584cf0ecc0800000000000000
+      internalID: -3683667107549914134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_48
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 983
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0242104de17e531a0800000000000000
+      internalID: -6830299140245609440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_49
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 975
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d748663925dccb0800000000000000
+      internalID: -4842123231319786082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_50
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 980
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c176f625c3b6ce0800000000000000
+      internalID: -1410967733496505210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_51
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 975
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa0f70dacadc13e0800000000000000
+      internalID: -2081548363135776095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_52
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 982
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da79db89d08f1b810800000000000000
+      internalID: 1779476065068881837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_53
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 973
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d185ddf80fffdac0800000000000000
+      internalID: -3828060744158182960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_54
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 978
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a50b326a019d7d0800000000000000
+      internalID: -2893262979859457514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_55
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 977
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9204e9afd3c8ad0800000000000000
+      internalID: -2698713930095646233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_56
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 978
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00350feaa895000d0800000000000000
+      internalID: -3458666061645196544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_57
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 975
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6363e3a4b4dd42880800000000000000
+      internalID: -8636534869951891914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_58
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 979
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4572987ef2846e70800000000000000
+      internalID: 9107548375906153803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_59
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 977
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10c8b0ea9788ad90800000000000000
+      internalID: -7086264914402557926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_60
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 974
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cba1dcc49e7a1e0800000000000000
+      internalID: -2186522577997218727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 964
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eca99769b5ba0a90800000000000000
+      internalID: -7346860034189841178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_62
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 958
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48edbdd26e4ba9f0800000000000000
+      internalID: -456184750714001332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_63
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 968
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77db13bb45764160800000000000000
+      internalID: 7009418838036699004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_64
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 964
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b566d1c0069bab20800000000000000
+      internalID: 3146773694644643254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 959
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f67f2f14d0ec470800000000000000
+      internalID: 8416679330502373206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 946
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eaa27c5fe3b2980800000000000000
+      internalID: -8562681041185493345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_67
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 954
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c069db4c5de99d0800000000000000
+      internalID: -2765538080187872187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_68
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 945
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50baadbf59d40fc0800000000000000
+      internalID: -3529457202724425638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 918
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320ab4c56e0adecc0800000000000000
+      internalID: -3680108409240444893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_70
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 941
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237cdc52d654ac5f0800000000000000
+      internalID: -735699254033660110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_71
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 939
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d78e1827fdfb14b0800000000000000
+      internalID: -5468498084539496491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_72
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 942
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d7553b6c80acf40800000000000000
+      internalID: 5749417523797130526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_73
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 945
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96abfe8fe90ef1d10800000000000000
+      internalID: 2098642924763855465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_74
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 933
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c04e556ab6f1b00800000000000000
+      internalID: 801477620844989565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_75
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 930
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df3d1810bf5a8e20800000000000000
+      internalID: 3353598082454208465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 895
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ac0ce05ad8518c0800000000000000
+      internalID: -4029158551556404589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_77
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 908
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5eb643e845e5fb0800000000000000
+      internalID: -4657191994912938525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_78
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 906
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f69da0ca651dfa0800000000000000
+      internalID: -5777741550023250120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_79
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 880
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7823822bd702e7de0800000000000000
+      internalID: -1333592715423108473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_80
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 861
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3dd75f64d862e10800000000000000
+      internalID: 2172579206158734307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_81
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 866
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02be95fca09ad3600800000000000000
+      internalID: 449701401700461344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_82
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 864
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f31a90d0cc59d9b0800000000000000
+      internalID: -5054907123543436296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_83
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 852
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6bdb8bbd1d9bde0800000000000000
+      internalID: -1316790674401675583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_84
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 819
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca949da126248670800000000000000
+      internalID: 8539992719489276612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_85
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 805
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd34ee1d7c74b650800000000000000
+      internalID: 6247755459900751305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_86
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 789
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac343a1227b413a0800000000000000
+      internalID: -6695525388896682841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_87
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 795
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e6178744fa69ab0800000000000000
+      internalID: -5001617627535020504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_88
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 788
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81f5279906243d40800000000000000
+      internalID: 5563113262341812623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_89
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 784
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661eb2be7d7f26e70800000000000000
+      internalID: 9107113903232115046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_90
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 782
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b16a3b9cc46300800000000000000
+      internalID: 244545246856328420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_91
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 774
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fd1ee8a96bfc3e0800000000000000
+      internalID: -2031204131982418077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_92
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 767
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0837795b5e069d7d0800000000000000
+      internalID: -2893174745898454144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_93
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 777
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514e900bd2f3b2b70800000000000000
+      internalID: 8875256956123210773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_94
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 777
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33291e789033f0c40800000000000000
+      internalID: 5480655387560612403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_95
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 768
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdd601af0290d460800000000000000
+      internalID: 7264466794772356593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_96
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 769
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3e99c28becfe2e0800000000000000
+      internalID: -2094228011286404136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_97
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 767
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad86f66a32059f070800000000000000
+      internalID: 8140625915495278810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_98
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 764
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19589ce383974f800800000000000000
+      internalID: 645273929099347345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_99
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 754
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e665e187132a90be0800000000000000
+      internalID: -1510497866653739410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_100
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 725
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a68e9e298c808500800000000000000
+      internalID: 396471288029152931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_101
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 708
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a134d540226053ff0800000000000000
+      internalID: -57132677100387558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_102
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 125
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a3170a254fac940800000000000000
+      internalID: 5317330945780562554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_103
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 129
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b578a7d3786078ce0800000000000000
+      internalID: -1403145580980828325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_104
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 118
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388d72b18b17b8e90800000000000000
+      internalID: -7022394158410639229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_105
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 118
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc8fd19acb7bacb0800000000000000
+      internalID: -4851648063600620292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_106
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f143fbc5ca4fa9b0800000000000000
+      internalID: -5066748842377788938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_107
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 90
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f73857c069ef6e0800000000000000
+      internalID: -1801837820646293712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_108
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 84
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1d82e2c69c96990800000000000000
+      internalID: -7392155846883880503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_109
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 89
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8827cf1d279af0030800000000000000
+      internalID: 3463172949085549192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_110
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 67
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca84f763121a2c8e0800000000000000
+      internalID: -1674598947408099156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_111
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 81
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b735f32c9aaee1f20800000000000000
+      internalID: 3395409183913235323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_112
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 62
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417b60d2fcfe09860800000000000000
+      internalID: 7534785849683523348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_113
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 63
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f486c813c3bad30800000000000000
+      internalID: 4443711640837836685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_114
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 70
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1555d7f88e86b990800000000000000
+      internalID: -7370547021220588258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_115
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 67
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54de02ded2808d770800000000000000
+      internalID: 8635661278827834693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_116
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f775e7dbda67a80800000000000000
+      internalID: -8469391019843551429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_117
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 70
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a037c3bdffe35cd20800000000000000
+      internalID: 3298111570734510858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_118
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0abdfc3d5d20ad0800000000000000
+      internalID: -2737390517785747282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_119
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3fef549a27c3d10800000000000000
+      internalID: 2106684797051925428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_120
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfdf289a87cdb410800000000000000
+      internalID: 1494570049429561268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_121
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 63
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999a1437eaf4b3fa0800000000000000
+      internalID: -5819970482769647207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_122
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 54
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be14f358a05a95a0800000000000000
+      internalID: -6513805227144765776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_123
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 51
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3766a390e9c75600800000000000000
+      internalID: 457055853588408124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_124
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079000fb2c63bdfe0800000000000000
+      internalID: -1163275868689135248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_125
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 57
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b63599cbcd1a8900800000000000000
+      internalID: 687394654224987829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_126
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 62
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63507b055766b6eb0800000000000000
+      internalID: -4725570729943825098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_127
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 63
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dd152a18eedff70800000000000000
+      internalID: 9222789852466109704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_128
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 44
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f2b35329b2a11c0800000000000000
+      internalID: -4532262168036692114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_129
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 54
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ace7da8b200b1fd0800000000000000
+      internalID: -2370300591867433822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_130
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 50
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187e386f51ca3f610800000000000000
+      internalID: 1653854698505234305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_131
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 53
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f4b835f484395e0800000000000000
+      internalID: -1904098711906332826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_132
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0693810940cc309a0800000000000000
+      internalID: -6267941936400156320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_133
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b498cffd6cc87c360800000000000000
+      internalID: 7189870115909568843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_134
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 58
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f7efc240fb779d0800000000000000
+      internalID: -2776540620594970860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_135
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 63
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93c873111f9ab8e0800000000000000
+      internalID: -1676853015552146529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_136
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c19eed707da5160800000000000000
+      internalID: 7015155798387530904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_137
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 43
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6984c7275c7779720800000000000000
+      internalID: 2852880578875508886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_138
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 48
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3574c7ee0a53990800000000000000
+      internalID: -7406837065993202742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_139
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 54
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d64fcb1f2570df0800000000000000
+      internalID: -214111259066077908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_140
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 35
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152910a765fab66b0800000000000000
+      internalID: -5301951350349655471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_141
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bb0a23d3d3ed560800000000000000
+      internalID: 7340371775712181071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_142
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09276792ad69f170800000000000000
+      internalID: 8212715940579059983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_143
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 44
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c60e9137133506e0800000000000000
+      internalID: -1872033895392868665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_144
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 45
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aea67df759c87f0800000000000000
+      internalID: -608947473294366152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_145
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 40
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc16b5641fa650f60800000000000000
+      internalID: 7999917897593610699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_146
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 18
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a8b57c92858d330800000000000000
+      internalID: 3735832827365395094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_147
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 34
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b976623d3370fe30800000000000000
+      internalID: 4535251531437865400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_148
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 31
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbfa3653a3fff200800000000000000
+      internalID: 216159189988998104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_149
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 37
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7810094afb42ad320800000000000000
+      internalID: 2583417741768655239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_150
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 32
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ea81be7fd6cc3f0800000000000000
+      internalID: -879206915675476440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_151
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 31
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a829d968371d43c0800000000000000
+      internalID: -4373814132045436765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_152
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 21
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b3e18cb005007e0800000000000000
+      internalID: -1801351839415911589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_153
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 32
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07331d57302c2970800000000000000
+      internalID: 8731389199721379597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_154
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79658aa548f467eb0800000000000000
+      internalID: -4722499729376127337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_155
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cb17afc360b2b40800000000000000
+      internalID: 5416429835812715557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_156
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99767d54b144c3b60800000000000000
+      internalID: 7727125944587478937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_157
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb58d53a11ee8100800000000000000
+      internalID: 112274543419612082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_158
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fa60b713c974000800000000000000
+      internalID: 20156459677822878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_159
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc911bafc6b676d0800000000000000
+      internalID: -2993003899296572198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_160
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d37ec57702ff630800000000000000
+      internalID: 3962921894141181271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_161
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 30
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae4ca73a68fdc510800000000000000
+      internalID: 1571184980106432167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_162
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 36
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9734b02f93d772c90800000000000000
+      internalID: -7194644191873645703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_163
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 26
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24402cb5337e10e90800000000000000
+      internalID: -7061108532971436990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_164
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 38
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4745ad85ed923860800000000000000
+      internalID: 7508237138029528908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_165
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20cff91125974190800000000000000
+      internalID: -7978244245460893651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_166
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 30
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374c5e0f23d1c0160800000000000000
+      internalID: 6992996426026697843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_167
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6218d0cadd6023580800000000000000
+      internalID: -8849002768685498074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_168
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930b2b0d2def02950800000000000000
+      internalID: 6422413250028286009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_169
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 22
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383533d750fdea6c0800000000000000
+      internalID: -4130118593583819901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_170
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 21
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cc3fc942f5adfd0800000000000000
+      internalID: -2316434447472014288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_171
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 28
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c102c196fa2df70800000000000000
+      internalID: 9210617053904378894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_172
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 22
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120c6895a68cf6ba0800000000000000
+      internalID: -6093431411714899935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_173
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 26
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f5dde878a795b00800000000000000
+      internalID: 817819529980501835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_174
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 29
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe83b083ce3f96180800000000000000
+      internalID: -9121491374384138001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_175
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7f714f1ae47ced0800000000000000
+      internalID: -2393858219432216595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_176
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0770d4e69edfad540800000000000000
+      internalID: 5033614712559699824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_177
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7cc97e324974a00800000000000000
+      internalID: 740723545656313798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_178
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 16
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf1a8f10439431a0800000000000000
+      internalID: -6830672831197863993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_179
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 16
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45cd7148955836a0800000000000000
+      internalID: -6469326752295566005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_180
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 17
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7a7e7602bb28360800000000000000
+      internalID: 7170499304583833550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_181
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 10
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73778cb6f8b1a820800000000000000
+      internalID: 2927824602631992189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_182
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 15
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45d5644b04e593d0800000000000000
+      internalID: -3200401223133571763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_183
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f24281627e76fec0800000000000000
+      internalID: -3533497827898277133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_184
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 14
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e2577f377ee9010800000000000000
+      internalID: 1197649036186037840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_185
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4219e37f5aac94140800000000000000
+      internalID: 4704514099931681060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_186
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d633f742b8aaed10800000000000000
+      internalID: 2155720855314970325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_187
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e8263ee855fd2c0800000000000000
+      internalID: -4404707838356451727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_188
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 6
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4781e436c4fe0b0800000000000000
+      internalID: -5697251014204689223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_189
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 5
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a50b2a517e08590800000000000000
+      internalID: -7673879684929529307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_190
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 8
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176df36642e8dfc60800000000000000
+      internalID: 7853589612189439601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_191
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 2
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26135bdb949fbb2c0800000000000000
+      internalID: -4414660914595942046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_192
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0320939fa3f0f70800000000000000
+      internalID: 9155601409545220277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_193
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 9
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc9711baa4da7670800000000000000
+      internalID: 8537369873214840006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_194
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 9
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f636faacc764680800000000000000
+      internalID: -8771186014289694917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_195
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 5
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68625f96235b5a240800000000000000
+      internalID: 4802443805791168134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_196
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 7
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f85a85a0fb677c40800000000000000
+      internalID: 5509991350424721655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_197
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 2
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da3e1b088c8cd6c0800000000000000
+      internalID: -4117261443393504554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_198
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aa941cf4c3e0460800000000000000
+      internalID: 7209766366709656069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_199
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 7
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d198ac72cb89cc0800000000000000
+      internalID: -3704003814424503033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_200
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 2
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f94417932679a20800000000000000
+      internalID: 3069029669929263004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_201
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 8
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048b109075195c550800000000000000
+      internalID: 6180505866635163712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cursor Jungle Beats Mama Elephant's Journey_202
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa4b14f3f23c01d0800000000000000
+      internalID: -3383273196708214106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cursor Jungle Beats Mama Elephant's Journey_0: 5025969587059803396
+      Cursor Jungle Beats Mama Elephant's Journey_1: 1219178188707364372
+      Cursor Jungle Beats Mama Elephant's Journey_10: -1067386172961597621
+      Cursor Jungle Beats Mama Elephant's Journey_100: 396471288029152931
+      Cursor Jungle Beats Mama Elephant's Journey_101: -57132677100387558
+      Cursor Jungle Beats Mama Elephant's Journey_102: 5317330945780562554
+      Cursor Jungle Beats Mama Elephant's Journey_103: -1403145580980828325
+      Cursor Jungle Beats Mama Elephant's Journey_104: -7022394158410639229
+      Cursor Jungle Beats Mama Elephant's Journey_105: -4851648063600620292
+      Cursor Jungle Beats Mama Elephant's Journey_106: -5066748842377788938
+      Cursor Jungle Beats Mama Elephant's Journey_107: -1801837820646293712
+      Cursor Jungle Beats Mama Elephant's Journey_108: -7392155846883880503
+      Cursor Jungle Beats Mama Elephant's Journey_109: 3463172949085549192
+      Cursor Jungle Beats Mama Elephant's Journey_11: -2468824634496419628
+      Cursor Jungle Beats Mama Elephant's Journey_110: -1674598947408099156
+      Cursor Jungle Beats Mama Elephant's Journey_111: 3395409183913235323
+      Cursor Jungle Beats Mama Elephant's Journey_112: 7534785849683523348
+      Cursor Jungle Beats Mama Elephant's Journey_113: 4443711640837836685
+      Cursor Jungle Beats Mama Elephant's Journey_114: -7370547021220588258
+      Cursor Jungle Beats Mama Elephant's Journey_115: 8635661278827834693
+      Cursor Jungle Beats Mama Elephant's Journey_116: -8469391019843551429
+      Cursor Jungle Beats Mama Elephant's Journey_117: 3298111570734510858
+      Cursor Jungle Beats Mama Elephant's Journey_118: -2737390517785747282
+      Cursor Jungle Beats Mama Elephant's Journey_119: 2106684797051925428
+      Cursor Jungle Beats Mama Elephant's Journey_12: -2792200168989240228
+      Cursor Jungle Beats Mama Elephant's Journey_120: 1494570049429561268
+      Cursor Jungle Beats Mama Elephant's Journey_121: -5819970482769647207
+      Cursor Jungle Beats Mama Elephant's Journey_122: -6513805227144765776
+      Cursor Jungle Beats Mama Elephant's Journey_123: 457055853588408124
+      Cursor Jungle Beats Mama Elephant's Journey_124: -1163275868689135248
+      Cursor Jungle Beats Mama Elephant's Journey_125: 687394654224987829
+      Cursor Jungle Beats Mama Elephant's Journey_126: -4725570729943825098
+      Cursor Jungle Beats Mama Elephant's Journey_127: 9222789852466109704
+      Cursor Jungle Beats Mama Elephant's Journey_128: -4532262168036692114
+      Cursor Jungle Beats Mama Elephant's Journey_129: -2370300591867433822
+      Cursor Jungle Beats Mama Elephant's Journey_13: 3468476391905551802
+      Cursor Jungle Beats Mama Elephant's Journey_130: 1653854698505234305
+      Cursor Jungle Beats Mama Elephant's Journey_131: -1904098711906332826
+      Cursor Jungle Beats Mama Elephant's Journey_132: -6267941936400156320
+      Cursor Jungle Beats Mama Elephant's Journey_133: 7189870115909568843
+      Cursor Jungle Beats Mama Elephant's Journey_134: -2776540620594970860
+      Cursor Jungle Beats Mama Elephant's Journey_135: -1676853015552146529
+      Cursor Jungle Beats Mama Elephant's Journey_136: 7015155798387530904
+      Cursor Jungle Beats Mama Elephant's Journey_137: 2852880578875508886
+      Cursor Jungle Beats Mama Elephant's Journey_138: -7406837065993202742
+      Cursor Jungle Beats Mama Elephant's Journey_139: -214111259066077908
+      Cursor Jungle Beats Mama Elephant's Journey_14: 6925957505126169427
+      Cursor Jungle Beats Mama Elephant's Journey_140: -5301951350349655471
+      Cursor Jungle Beats Mama Elephant's Journey_141: 7340371775712181071
+      Cursor Jungle Beats Mama Elephant's Journey_142: 8212715940579059983
+      Cursor Jungle Beats Mama Elephant's Journey_143: -1872033895392868665
+      Cursor Jungle Beats Mama Elephant's Journey_144: -608947473294366152
+      Cursor Jungle Beats Mama Elephant's Journey_145: 7999917897593610699
+      Cursor Jungle Beats Mama Elephant's Journey_146: 3735832827365395094
+      Cursor Jungle Beats Mama Elephant's Journey_147: 4535251531437865400
+      Cursor Jungle Beats Mama Elephant's Journey_148: 216159189988998104
+      Cursor Jungle Beats Mama Elephant's Journey_149: 2583417741768655239
+      Cursor Jungle Beats Mama Elephant's Journey_15: 6714324658212114903
+      Cursor Jungle Beats Mama Elephant's Journey_150: -879206915675476440
+      Cursor Jungle Beats Mama Elephant's Journey_151: -4373814132045436765
+      Cursor Jungle Beats Mama Elephant's Journey_152: -1801351839415911589
+      Cursor Jungle Beats Mama Elephant's Journey_153: 8731389199721379597
+      Cursor Jungle Beats Mama Elephant's Journey_154: -4722499729376127337
+      Cursor Jungle Beats Mama Elephant's Journey_155: 5416429835812715557
+      Cursor Jungle Beats Mama Elephant's Journey_156: 7727125944587478937
+      Cursor Jungle Beats Mama Elephant's Journey_157: 112274543419612082
+      Cursor Jungle Beats Mama Elephant's Journey_158: 20156459677822878
+      Cursor Jungle Beats Mama Elephant's Journey_159: -2993003899296572198
+      Cursor Jungle Beats Mama Elephant's Journey_16: -7893544369391586911
+      Cursor Jungle Beats Mama Elephant's Journey_160: 3962921894141181271
+      Cursor Jungle Beats Mama Elephant's Journey_161: 1571184980106432167
+      Cursor Jungle Beats Mama Elephant's Journey_162: -7194644191873645703
+      Cursor Jungle Beats Mama Elephant's Journey_163: -7061108532971436990
+      Cursor Jungle Beats Mama Elephant's Journey_164: 7508237138029528908
+      Cursor Jungle Beats Mama Elephant's Journey_165: -7978244245460893651
+      Cursor Jungle Beats Mama Elephant's Journey_166: 6992996426026697843
+      Cursor Jungle Beats Mama Elephant's Journey_167: -8849002768685498074
+      Cursor Jungle Beats Mama Elephant's Journey_168: 6422413250028286009
+      Cursor Jungle Beats Mama Elephant's Journey_169: -4130118593583819901
+      Cursor Jungle Beats Mama Elephant's Journey_17: -2109888863596909176
+      Cursor Jungle Beats Mama Elephant's Journey_170: -2316434447472014288
+      Cursor Jungle Beats Mama Elephant's Journey_171: 9210617053904378894
+      Cursor Jungle Beats Mama Elephant's Journey_172: -6093431411714899935
+      Cursor Jungle Beats Mama Elephant's Journey_173: 817819529980501835
+      Cursor Jungle Beats Mama Elephant's Journey_174: -9121491374384138001
+      Cursor Jungle Beats Mama Elephant's Journey_175: -2393858219432216595
+      Cursor Jungle Beats Mama Elephant's Journey_176: 5033614712559699824
+      Cursor Jungle Beats Mama Elephant's Journey_177: 740723545656313798
+      Cursor Jungle Beats Mama Elephant's Journey_178: -6830672831197863993
+      Cursor Jungle Beats Mama Elephant's Journey_179: -6469326752295566005
+      Cursor Jungle Beats Mama Elephant's Journey_18: 2479738533788032051
+      Cursor Jungle Beats Mama Elephant's Journey_180: 7170499304583833550
+      Cursor Jungle Beats Mama Elephant's Journey_181: 2927824602631992189
+      Cursor Jungle Beats Mama Elephant's Journey_182: -3200401223133571763
+      Cursor Jungle Beats Mama Elephant's Journey_183: -3533497827898277133
+      Cursor Jungle Beats Mama Elephant's Journey_184: 1197649036186037840
+      Cursor Jungle Beats Mama Elephant's Journey_185: 4704514099931681060
+      Cursor Jungle Beats Mama Elephant's Journey_186: 2155720855314970325
+      Cursor Jungle Beats Mama Elephant's Journey_187: -4404707838356451727
+      Cursor Jungle Beats Mama Elephant's Journey_188: -5697251014204689223
+      Cursor Jungle Beats Mama Elephant's Journey_189: -7673879684929529307
+      Cursor Jungle Beats Mama Elephant's Journey_19: 647025236063743963
+      Cursor Jungle Beats Mama Elephant's Journey_190: 7853589612189439601
+      Cursor Jungle Beats Mama Elephant's Journey_191: -4414660914595942046
+      Cursor Jungle Beats Mama Elephant's Journey_192: 9155601409545220277
+      Cursor Jungle Beats Mama Elephant's Journey_193: 8537369873214840006
+      Cursor Jungle Beats Mama Elephant's Journey_194: -8771186014289694917
+      Cursor Jungle Beats Mama Elephant's Journey_195: 4802443805791168134
+      Cursor Jungle Beats Mama Elephant's Journey_196: 5509991350424721655
+      Cursor Jungle Beats Mama Elephant's Journey_197: -4117261443393504554
+      Cursor Jungle Beats Mama Elephant's Journey_198: 7209766366709656069
+      Cursor Jungle Beats Mama Elephant's Journey_199: -3704003814424503033
+      Cursor Jungle Beats Mama Elephant's Journey_2: -1138589908457361364
+      Cursor Jungle Beats Mama Elephant's Journey_20: 6736228168024811566
+      Cursor Jungle Beats Mama Elephant's Journey_200: 3069029669929263004
+      Cursor Jungle Beats Mama Elephant's Journey_201: 6180505866635163712
+      Cursor Jungle Beats Mama Elephant's Journey_202: -3383273196708214106
+      Cursor Jungle Beats Mama Elephant's Journey_21: 7932368439751064354
+      Cursor Jungle Beats Mama Elephant's Journey_22: -7675657256414229373
+      Cursor Jungle Beats Mama Elephant's Journey_23: -5319875240931138595
+      Cursor Jungle Beats Mama Elephant's Journey_24: 6807855603241864470
+      Cursor Jungle Beats Mama Elephant's Journey_25: 243275920276265536
+      Cursor Jungle Beats Mama Elephant's Journey_26: -2793987024532879246
+      Cursor Jungle Beats Mama Elephant's Journey_27: 7024298657253959199
+      Cursor Jungle Beats Mama Elephant's Journey_28: -4090253057218071678
+      Cursor Jungle Beats Mama Elephant's Journey_29: 3782775272542203700
+      Cursor Jungle Beats Mama Elephant's Journey_3: -8545872273341887858
+      Cursor Jungle Beats Mama Elephant's Journey_30: 2219841018110057626
+      Cursor Jungle Beats Mama Elephant's Journey_31: -4021861791204439893
+      Cursor Jungle Beats Mama Elephant's Journey_32: -5083856509226229980
+      Cursor Jungle Beats Mama Elephant's Journey_33: 7118352192023881607
+      Cursor Jungle Beats Mama Elephant's Journey_34: -586773508379740845
+      Cursor Jungle Beats Mama Elephant's Journey_35: 7208147308761796858
+      Cursor Jungle Beats Mama Elephant's Journey_36: -6593084495111779840
+      Cursor Jungle Beats Mama Elephant's Journey_37: -9140927473703098558
+      Cursor Jungle Beats Mama Elephant's Journey_38: 4744243200383303626
+      Cursor Jungle Beats Mama Elephant's Journey_39: -600681398920797692
+      Cursor Jungle Beats Mama Elephant's Journey_4: 1117635234840139637
+      Cursor Jungle Beats Mama Elephant's Journey_40: 4862668390561484938
+      Cursor Jungle Beats Mama Elephant's Journey_41: 2624465451851890318
+      Cursor Jungle Beats Mama Elephant's Journey_42: 2850672706174905010
+      Cursor Jungle Beats Mama Elephant's Journey_43: -5621726007733278528
+      Cursor Jungle Beats Mama Elephant's Journey_44: 373149055443315517
+      Cursor Jungle Beats Mama Elephant's Journey_45: 7337296222374333293
+      Cursor Jungle Beats Mama Elephant's Journey_46: -6623425096498304894
+      Cursor Jungle Beats Mama Elephant's Journey_47: -3683667107549914134
+      Cursor Jungle Beats Mama Elephant's Journey_48: -6830299140245609440
+      Cursor Jungle Beats Mama Elephant's Journey_49: -4842123231319786082
+      Cursor Jungle Beats Mama Elephant's Journey_5: 8838906204525988330
+      Cursor Jungle Beats Mama Elephant's Journey_50: -1410967733496505210
+      Cursor Jungle Beats Mama Elephant's Journey_51: -2081548363135776095
+      Cursor Jungle Beats Mama Elephant's Journey_52: 1779476065068881837
+      Cursor Jungle Beats Mama Elephant's Journey_53: -3828060744158182960
+      Cursor Jungle Beats Mama Elephant's Journey_54: -2893262979859457514
+      Cursor Jungle Beats Mama Elephant's Journey_55: -2698713930095646233
+      Cursor Jungle Beats Mama Elephant's Journey_56: -3458666061645196544
+      Cursor Jungle Beats Mama Elephant's Journey_57: -8636534869951891914
+      Cursor Jungle Beats Mama Elephant's Journey_58: 9107548375906153803
+      Cursor Jungle Beats Mama Elephant's Journey_59: -7086264914402557926
+      Cursor Jungle Beats Mama Elephant's Journey_6: -4491362113651148592
+      Cursor Jungle Beats Mama Elephant's Journey_60: -2186522577997218727
+      Cursor Jungle Beats Mama Elephant's Journey_61: -7346860034189841178
+      Cursor Jungle Beats Mama Elephant's Journey_62: -456184750714001332
+      Cursor Jungle Beats Mama Elephant's Journey_63: 7009418838036699004
+      Cursor Jungle Beats Mama Elephant's Journey_64: 3146773694644643254
+      Cursor Jungle Beats Mama Elephant's Journey_65: 8416679330502373206
+      Cursor Jungle Beats Mama Elephant's Journey_66: -8562681041185493345
+      Cursor Jungle Beats Mama Elephant's Journey_67: -2765538080187872187
+      Cursor Jungle Beats Mama Elephant's Journey_68: -3529457202724425638
+      Cursor Jungle Beats Mama Elephant's Journey_69: -3680108409240444893
+      Cursor Jungle Beats Mama Elephant's Journey_7: -6142071528979011684
+      Cursor Jungle Beats Mama Elephant's Journey_70: -735699254033660110
+      Cursor Jungle Beats Mama Elephant's Journey_71: -5468498084539496491
+      Cursor Jungle Beats Mama Elephant's Journey_72: 5749417523797130526
+      Cursor Jungle Beats Mama Elephant's Journey_73: 2098642924763855465
+      Cursor Jungle Beats Mama Elephant's Journey_74: 801477620844989565
+      Cursor Jungle Beats Mama Elephant's Journey_75: 3353598082454208465
+      Cursor Jungle Beats Mama Elephant's Journey_76: -4029158551556404589
+      Cursor Jungle Beats Mama Elephant's Journey_77: -4657191994912938525
+      Cursor Jungle Beats Mama Elephant's Journey_78: -5777741550023250120
+      Cursor Jungle Beats Mama Elephant's Journey_79: -1333592715423108473
+      Cursor Jungle Beats Mama Elephant's Journey_8: 9195633854640604392
+      Cursor Jungle Beats Mama Elephant's Journey_80: 2172579206158734307
+      Cursor Jungle Beats Mama Elephant's Journey_81: 449701401700461344
+      Cursor Jungle Beats Mama Elephant's Journey_82: -5054907123543436296
+      Cursor Jungle Beats Mama Elephant's Journey_83: -1316790674401675583
+      Cursor Jungle Beats Mama Elephant's Journey_84: 8539992719489276612
+      Cursor Jungle Beats Mama Elephant's Journey_85: 6247755459900751305
+      Cursor Jungle Beats Mama Elephant's Journey_86: -6695525388896682841
+      Cursor Jungle Beats Mama Elephant's Journey_87: -5001617627535020504
+      Cursor Jungle Beats Mama Elephant's Journey_88: 5563113262341812623
+      Cursor Jungle Beats Mama Elephant's Journey_89: 9107113903232115046
+      Cursor Jungle Beats Mama Elephant's Journey_9: 2886542908260629311
+      Cursor Jungle Beats Mama Elephant's Journey_90: 244545246856328420
+      Cursor Jungle Beats Mama Elephant's Journey_91: -2031204131982418077
+      Cursor Jungle Beats Mama Elephant's Journey_92: -2893174745898454144
+      Cursor Jungle Beats Mama Elephant's Journey_93: 8875256956123210773
+      Cursor Jungle Beats Mama Elephant's Journey_94: 5480655387560612403
+      Cursor Jungle Beats Mama Elephant's Journey_95: 7264466794772356593
+      Cursor Jungle Beats Mama Elephant's Journey_96: -2094228011286404136
+      Cursor Jungle Beats Mama Elephant's Journey_97: 8140625915495278810
+      Cursor Jungle Beats Mama Elephant's Journey_98: 645273929099347345
+      Cursor Jungle Beats Mama Elephant's Journey_99: -1510497866653739410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

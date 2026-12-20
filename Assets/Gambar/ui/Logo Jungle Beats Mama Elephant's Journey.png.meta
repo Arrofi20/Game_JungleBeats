@@ -1,0 +1,2030 @@
+fileFormatVersion: 2
+guid: cf9202924e2604f418a330d465252ee0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8932867553100557973
+    second: Logo Jungle Beats Mama Elephant's Journey_0
+  - first:
+      213: 4273214564255878897
+    second: Logo Jungle Beats Mama Elephant's Journey_1
+  - first:
+      213: -4334992513305921974
+    second: Logo Jungle Beats Mama Elephant's Journey_2
+  - first:
+      213: -399520027646811278
+    second: Logo Jungle Beats Mama Elephant's Journey_3
+  - first:
+      213: -2705065448718398332
+    second: Logo Jungle Beats Mama Elephant's Journey_4
+  - first:
+      213: 6077863799559288037
+    second: Logo Jungle Beats Mama Elephant's Journey_5
+  - first:
+      213: 8727012254393588554
+    second: Logo Jungle Beats Mama Elephant's Journey_6
+  - first:
+      213: -898010719820732183
+    second: Logo Jungle Beats Mama Elephant's Journey_7
+  - first:
+      213: -3617890981728219523
+    second: Logo Jungle Beats Mama Elephant's Journey_8
+  - first:
+      213: 1759989561382080388
+    second: Logo Jungle Beats Mama Elephant's Journey_9
+  - first:
+      213: 3839347255852027546
+    second: Logo Jungle Beats Mama Elephant's Journey_10
+  - first:
+      213: -935196642226535020
+    second: Logo Jungle Beats Mama Elephant's Journey_11
+  - first:
+      213: 318893104337592970
+    second: Logo Jungle Beats Mama Elephant's Journey_12
+  - first:
+      213: 3559246659090528873
+    second: Logo Jungle Beats Mama Elephant's Journey_13
+  - first:
+      213: 7846744368482237350
+    second: Logo Jungle Beats Mama Elephant's Journey_14
+  - first:
+      213: -8980191476078192129
+    second: Logo Jungle Beats Mama Elephant's Journey_15
+  - first:
+      213: -4181832921464184131
+    second: Logo Jungle Beats Mama Elephant's Journey_16
+  - first:
+      213: -6600706956992881526
+    second: Logo Jungle Beats Mama Elephant's Journey_17
+  - first:
+      213: -6637122115248351423
+    second: Logo Jungle Beats Mama Elephant's Journey_18
+  - first:
+      213: 1818302765377443697
+    second: Logo Jungle Beats Mama Elephant's Journey_19
+  - first:
+      213: 3031770142051371208
+    second: Logo Jungle Beats Mama Elephant's Journey_20
+  - first:
+      213: -3316135966066619930
+    second: Logo Jungle Beats Mama Elephant's Journey_21
+  - first:
+      213: -3290603207080931657
+    second: Logo Jungle Beats Mama Elephant's Journey_22
+  - first:
+      213: -9088425436447059526
+    second: Logo Jungle Beats Mama Elephant's Journey_23
+  - first:
+      213: 1637370358969661647
+    second: Logo Jungle Beats Mama Elephant's Journey_24
+  - first:
+      213: -826111333037937018
+    second: Logo Jungle Beats Mama Elephant's Journey_25
+  - first:
+      213: -36045185685625901
+    second: Logo Jungle Beats Mama Elephant's Journey_26
+  - first:
+      213: 4598590712108190246
+    second: Logo Jungle Beats Mama Elephant's Journey_27
+  - first:
+      213: 4101882216263641623
+    second: Logo Jungle Beats Mama Elephant's Journey_28
+  - first:
+      213: 8337137737020323611
+    second: Logo Jungle Beats Mama Elephant's Journey_29
+  - first:
+      213: 7245891414256745153
+    second: Logo Jungle Beats Mama Elephant's Journey_30
+  - first:
+      213: 7359308334001839161
+    second: Logo Jungle Beats Mama Elephant's Journey_31
+  - first:
+      213: -4903080919783176508
+    second: Logo Jungle Beats Mama Elephant's Journey_32
+  - first:
+      213: -290647528362820618
+    second: Logo Jungle Beats Mama Elephant's Journey_33
+  - first:
+      213: 9157755715037314445
+    second: Logo Jungle Beats Mama Elephant's Journey_34
+  - first:
+      213: 4069635779206853908
+    second: Logo Jungle Beats Mama Elephant's Journey_35
+  - first:
+      213: 9178869284863433442
+    second: Logo Jungle Beats Mama Elephant's Journey_36
+  - first:
+      213: 6585212285315657010
+    second: Logo Jungle Beats Mama Elephant's Journey_37
+  - first:
+      213: -4596982387127110025
+    second: Logo Jungle Beats Mama Elephant's Journey_38
+  - first:
+      213: 3094461481399216166
+    second: Logo Jungle Beats Mama Elephant's Journey_39
+  - first:
+      213: 5347510717550108622
+    second: Logo Jungle Beats Mama Elephant's Journey_40
+  - first:
+      213: 7625227687667861891
+    second: Logo Jungle Beats Mama Elephant's Journey_41
+  - first:
+      213: 2052604499608795711
+    second: Logo Jungle Beats Mama Elephant's Journey_42
+  - first:
+      213: -8255246994419577880
+    second: Logo Jungle Beats Mama Elephant's Journey_43
+  - first:
+      213: 4109926002808417927
+    second: Logo Jungle Beats Mama Elephant's Journey_44
+  - first:
+      213: -2263510568928900661
+    second: Logo Jungle Beats Mama Elephant's Journey_45
+  - first:
+      213: -8976636475754546628
+    second: Logo Jungle Beats Mama Elephant's Journey_46
+  - first:
+      213: 8163226272231061427
+    second: Logo Jungle Beats Mama Elephant's Journey_47
+  - first:
+      213: -4970619849396146512
+    second: Logo Jungle Beats Mama Elephant's Journey_48
+  - first:
+      213: -2531814394920574887
+    second: Logo Jungle Beats Mama Elephant's Journey_49
+  - first:
+      213: -5130036640828218496
+    second: Logo Jungle Beats Mama Elephant's Journey_50
+  - first:
+      213: -2103641719060667163
+    second: Logo Jungle Beats Mama Elephant's Journey_51
+  - first:
+      213: 868086351137847948
+    second: Logo Jungle Beats Mama Elephant's Journey_52
+  - first:
+      213: 6460851454750067671
+    second: Logo Jungle Beats Mama Elephant's Journey_53
+  - first:
+      213: -9129641099616520134
+    second: Logo Jungle Beats Mama Elephant's Journey_54
+  - first:
+      213: 5386616795062759017
+    second: Logo Jungle Beats Mama Elephant's Journey_55
+  - first:
+      213: 7220880625452928782
+    second: Logo Jungle Beats Mama Elephant's Journey_56
+  - first:
+      213: 8635423336707465481
+    second: Logo Jungle Beats Mama Elephant's Journey_57
+  - first:
+      213: 9026670537077602247
+    second: Logo Jungle Beats Mama Elephant's Journey_58
+  - first:
+      213: 1732130751167697758
+    second: Logo Jungle Beats Mama Elephant's Journey_59
+  - first:
+      213: 2956340113853046199
+    second: Logo Jungle Beats Mama Elephant's Journey_60
+  - first:
+      213: -3042000379929277259
+    second: Logo Jungle Beats Mama Elephant's Journey_61
+  - first:
+      213: 5412693676102677871
+    second: Logo Jungle Beats Mama Elephant's Journey_62
+  - first:
+      213: 3008410495175445237
+    second: Logo Jungle Beats Mama Elephant's Journey_63
+  - first:
+      213: -4834230794897380902
+    second: Logo Jungle Beats Mama Elephant's Journey_64
+  - first:
+      213: 5396623179955563581
+    second: Logo Jungle Beats Mama Elephant's Journey_65
+  - first:
+      213: -1934919583212078046
+    second: Logo Jungle Beats Mama Elephant's Journey_66
+  - first:
+      213: 3326053589643366603
+    second: Logo Jungle Beats Mama Elephant's Journey_67
+  - first:
+      213: 937722586483647435
+    second: Logo Jungle Beats Mama Elephant's Journey_68
+  - first:
+      213: 7326495217303345134
+    second: Logo Jungle Beats Mama Elephant's Journey_69
+  - first:
+      213: -1795828093492063842
+    second: Logo Jungle Beats Mama Elephant's Journey_70
+  - first:
+      213: 7818791778832087212
+    second: Logo Jungle Beats Mama Elephant's Journey_71
+  - first:
+      213: 2894564433827410305
+    second: Logo Jungle Beats Mama Elephant's Journey_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eeb2016bbe7fb70800000000000000
+      internalID: 8932867553100557973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_1
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1005
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe4f7771028d4b30800000000000000
+      internalID: 4273214564255878897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 460
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a463c64e64307d3c0800000000000000
+      internalID: -4334992513305921974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_3
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 133
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273257fc6ae947af0800000000000000
+      internalID: -399520027646811278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_4
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 101
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c05f27e4da57ad0800000000000000
+      internalID: -2705065448718398332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_5
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4ffed7ce8e85450800000000000000
+      internalID: 6077863799559288037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 84
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b5c9d58639c1970800000000000000
+      internalID: 8727012254393588554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8a7981200a983f0800000000000000
+      internalID: -898010719820732183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e000e025baacdc0800000000000000
+      internalID: -3617890981728219523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f03966e2dbc6810800000000000000
+      internalID: 1759989561382080388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e4e6accf9184530800000000000000
+      internalID: 3839347255852027546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 76
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49503f8db938503f0800000000000000
+      internalID: -935196642226535020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 77
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a822d5db69fec6400800000000000000
+      internalID: 318893104337592970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 84
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a361f8afbf46130800000000000000
+      internalID: 3559246659090528873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_14
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab3ea6ed6c35ec60800000000000000
+      internalID: 7846744368482237350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 72
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff95e5d7e63ff5380800000000000000
+      internalID: -8980191476078192129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_16
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 72
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2e71e3d1527f5c0800000000000000
+      internalID: -4181832921464184131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_17
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 68
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c5df1aef39564a0800000000000000
+      internalID: -6600706956992881526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_18
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 55
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1479bb5e99434e3a0800000000000000
+      internalID: -6637122115248351423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_19
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 58
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177de683bb8eb3910800000000000000
+      internalID: 1818302765377443697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_20
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 64
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c88b9591e2031a20800000000000000
+      internalID: 3031770142051371208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9c3b398e7baf1d0800000000000000
+      internalID: -3316135966066619930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 35
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be0e2941dd6552d0800000000000000
+      internalID: -3290603207080931657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_23
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 50
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1d2f4d73d6fd180800000000000000
+      internalID: -9088425436447059526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_24
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 58
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8f3249aab19b610800000000000000
+      internalID: 1637370358969661647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_25
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 51
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e69599e101984f0800000000000000
+      internalID: -826111333037937018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_26
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d368573811ff7ff0800000000000000
+      internalID: -36045185685625901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_27
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a8e9663e971df30800000000000000
+      internalID: 4598590712108190246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_28
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ae2ea9420dce830800000000000000
+      internalID: 4101882216263641623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_29
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 37
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17b99a899673b370800000000000000
+      internalID: 8337137737020323611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_30
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 44
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca73d3d9d39e8460800000000000000
+      internalID: 7245891414256745153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_31
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c50c040f3812660800000000000000
+      internalID: 7359308334001839161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_32
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 30
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6045f81e1c4fbb0800000000000000
+      internalID: -4903080919783176508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_33
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 22
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbb615ec9967fbf0800000000000000
+      internalID: -290647528362820618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_34
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 42
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d3a9e8d42e61f70800000000000000
+      internalID: 9157755715037314445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_35
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41538d8ed204a7830800000000000000
+      internalID: 4069635779206853908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_36
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 35
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea570c9bf4e16f70800000000000000
+      internalID: 9178869284863433442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_37
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d27ccfeaf536b50800000000000000
+      internalID: 6585212285315657010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_38
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 27
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776bf80ffdc3430c0800000000000000
+      internalID: -4596982387127110025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_39
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628ede9725cb1fa20800000000000000
+      internalID: 3094461481399216166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_40
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 24
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf1b205aac263a40800000000000000
+      internalID: 5347510717550108622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_41
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 32
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3898ae68e2042d960800000000000000
+      internalID: 7625227687667861891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_42
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 22
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3afc8fcae05c7c10800000000000000
+      internalID: 2052604499608795711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_43
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb8284c8987f6d80800000000000000
+      internalID: -8255246994419577880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_44
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 18
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e698a9ce3690930800000000000000
+      internalID: 4109926002808417927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_45
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc986a151256690e0800000000000000
+      internalID: -2263510568928900661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_46
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 19
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af5d08fa49c6380800000000000000
+      internalID: -8976636475754546628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_47
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 12
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7f7714b0b994170800000000000000
+      internalID: 8163226272231061427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_48
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 19
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0beac3b159fc40bb0800000000000000
+      internalID: -4970619849396146512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_49
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 22
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950e981d8303ddcd0800000000000000
+      internalID: -2531814394920574887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_50
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08322b2fad27ec8b0800000000000000
+      internalID: -5130036640828218496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_51
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e462b8800d5ec2e0800000000000000
+      internalID: -2103641719060667163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_52
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 7
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8abfe1efef0c0c00800000000000000
+      internalID: 868086351137847948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_53
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db81f2ca2e89a950800000000000000
+      internalID: 6460851454750067671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_54
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 8
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38fc827acffc4180800000000000000
+      internalID: -9129641099616520134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_55
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 4
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e6ed28f6b11ca40800000000000000
+      internalID: 5386616795062759017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_56
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 3
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f4f95cba8b53460800000000000000
+      internalID: 7220880625452928782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_57
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 14
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9012195b5cf27d770800000000000000
+      internalID: 8635423336707465481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_58
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7bef2370d254d70800000000000000
+      internalID: 9026670537077602247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_59
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5391efadb3c90810800000000000000
+      internalID: 1732130751167697758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_60
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd2719ba7070920800000000000000
+      internalID: 2956340113853046199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_61
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 11
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc46bb85c4a8c5d0800000000000000
+      internalID: -3042000379929277259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_62
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 0
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f657a128830cd1b40800000000000000
+      internalID: 5412693676102677871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_63
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa4d77f76500c920800000000000000
+      internalID: 3008410495175445237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_64
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 5
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad923e374bc59ecb0800000000000000
+      internalID: -4834230794897380902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_65
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 4
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ce3eb8038a4ea40800000000000000
+      internalID: 5396623179955563581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_66
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c72b504e8c525e0800000000000000
+      internalID: -1934919583212078046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_67
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc01b9a1e14882e20800000000000000
+      internalID: 3326053589643366603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_68
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 5
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e73169b5730d00800000000000000
+      internalID: 937722586483647435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_69
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7d6fb2590fca560800000000000000
+      internalID: 7326495217303345134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_70
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e911db91ddfe317e0800000000000000
+      internalID: -1795828093492063842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_71
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8f70672bde18c60800000000000000
+      internalID: 7818791778832087212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Jungle Beats Mama Elephant's Journey_72
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 5
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18133c9340f8b2820800000000000000
+      internalID: 2894564433827410305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logo Jungle Beats Mama Elephant's Journey_0: 8932867553100557973
+      Logo Jungle Beats Mama Elephant's Journey_1: 4273214564255878897
+      Logo Jungle Beats Mama Elephant's Journey_10: 3839347255852027546
+      Logo Jungle Beats Mama Elephant's Journey_11: -935196642226535020
+      Logo Jungle Beats Mama Elephant's Journey_12: 318893104337592970
+      Logo Jungle Beats Mama Elephant's Journey_13: 3559246659090528873
+      Logo Jungle Beats Mama Elephant's Journey_14: 7846744368482237350
+      Logo Jungle Beats Mama Elephant's Journey_15: -8980191476078192129
+      Logo Jungle Beats Mama Elephant's Journey_16: -4181832921464184131
+      Logo Jungle Beats Mama Elephant's Journey_17: -6600706956992881526
+      Logo Jungle Beats Mama Elephant's Journey_18: -6637122115248351423
+      Logo Jungle Beats Mama Elephant's Journey_19: 1818302765377443697
+      Logo Jungle Beats Mama Elephant's Journey_2: -4334992513305921974
+      Logo Jungle Beats Mama Elephant's Journey_20: 3031770142051371208
+      Logo Jungle Beats Mama Elephant's Journey_21: -3316135966066619930
+      Logo Jungle Beats Mama Elephant's Journey_22: -3290603207080931657
+      Logo Jungle Beats Mama Elephant's Journey_23: -9088425436447059526
+      Logo Jungle Beats Mama Elephant's Journey_24: 1637370358969661647
+      Logo Jungle Beats Mama Elephant's Journey_25: -826111333037937018
+      Logo Jungle Beats Mama Elephant's Journey_26: -36045185685625901
+      Logo Jungle Beats Mama Elephant's Journey_27: 4598590712108190246
+      Logo Jungle Beats Mama Elephant's Journey_28: 4101882216263641623
+      Logo Jungle Beats Mama Elephant's Journey_29: 8337137737020323611
+      Logo Jungle Beats Mama Elephant's Journey_3: -399520027646811278
+      Logo Jungle Beats Mama Elephant's Journey_30: 7245891414256745153
+      Logo Jungle Beats Mama Elephant's Journey_31: 7359308334001839161
+      Logo Jungle Beats Mama Elephant's Journey_32: -4903080919783176508
+      Logo Jungle Beats Mama Elephant's Journey_33: -290647528362820618
+      Logo Jungle Beats Mama Elephant's Journey_34: 9157755715037314445
+      Logo Jungle Beats Mama Elephant's Journey_35: 4069635779206853908
+      Logo Jungle Beats Mama Elephant's Journey_36: 9178869284863433442
+      Logo Jungle Beats Mama Elephant's Journey_37: 6585212285315657010
+      Logo Jungle Beats Mama Elephant's Journey_38: -4596982387127110025
+      Logo Jungle Beats Mama Elephant's Journey_39: 3094461481399216166
+      Logo Jungle Beats Mama Elephant's Journey_4: -2705065448718398332
+      Logo Jungle Beats Mama Elephant's Journey_40: 5347510717550108622
+      Logo Jungle Beats Mama Elephant's Journey_41: 7625227687667861891
+      Logo Jungle Beats Mama Elephant's Journey_42: 2052604499608795711
+      Logo Jungle Beats Mama Elephant's Journey_43: -8255246994419577880
+      Logo Jungle Beats Mama Elephant's Journey_44: 4109926002808417927
+      Logo Jungle Beats Mama Elephant's Journey_45: -2263510568928900661
+      Logo Jungle Beats Mama Elephant's Journey_46: -8976636475754546628
+      Logo Jungle Beats Mama Elephant's Journey_47: 8163226272231061427
+      Logo Jungle Beats Mama Elephant's Journey_48: -4970619849396146512
+      Logo Jungle Beats Mama Elephant's Journey_49: -2531814394920574887
+      Logo Jungle Beats Mama Elephant's Journey_5: 6077863799559288037
+      Logo Jungle Beats Mama Elephant's Journey_50: -5130036640828218496
+      Logo Jungle Beats Mama Elephant's Journey_51: -2103641719060667163
+      Logo Jungle Beats Mama Elephant's Journey_52: 868086351137847948
+      Logo Jungle Beats Mama Elephant's Journey_53: 6460851454750067671
+      Logo Jungle Beats Mama Elephant's Journey_54: -9129641099616520134
+      Logo Jungle Beats Mama Elephant's Journey_55: 5386616795062759017
+      Logo Jungle Beats Mama Elephant's Journey_56: 7220880625452928782
+      Logo Jungle Beats Mama Elephant's Journey_57: 8635423336707465481
+      Logo Jungle Beats Mama Elephant's Journey_58: 9026670537077602247
+      Logo Jungle Beats Mama Elephant's Journey_59: 1732130751167697758
+      Logo Jungle Beats Mama Elephant's Journey_6: 8727012254393588554
+      Logo Jungle Beats Mama Elephant's Journey_60: 2956340113853046199
+      Logo Jungle Beats Mama Elephant's Journey_61: -3042000379929277259
+      Logo Jungle Beats Mama Elephant's Journey_62: 5412693676102677871
+      Logo Jungle Beats Mama Elephant's Journey_63: 3008410495175445237
+      Logo Jungle Beats Mama Elephant's Journey_64: -4834230794897380902
+      Logo Jungle Beats Mama Elephant's Journey_65: 5396623179955563581
+      Logo Jungle Beats Mama Elephant's Journey_66: -1934919583212078046
+      Logo Jungle Beats Mama Elephant's Journey_67: 3326053589643366603
+      Logo Jungle Beats Mama Elephant's Journey_68: 937722586483647435
+      Logo Jungle Beats Mama Elephant's Journey_69: 7326495217303345134
+      Logo Jungle Beats Mama Elephant's Journey_7: -898010719820732183
+      Logo Jungle Beats Mama Elephant's Journey_70: -1795828093492063842
+      Logo Jungle Beats Mama Elephant's Journey_71: 7818791778832087212
+      Logo Jungle Beats Mama Elephant's Journey_72: 2894564433827410305
+      Logo Jungle Beats Mama Elephant's Journey_8: -3617890981728219523
+      Logo Jungle Beats Mama Elephant's Journey_9: 1759989561382080388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
